@@ -216826,5 +216826,191 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/united-states/who-will-be-next-race-for-us-president-is-the-most-wide-open-in-generations": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/haitians-fleeing-gang-violence-ferried-to-safety-as-fighting-displaces-thousands": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxONnBydUtNNW9NUHJmSk1Wak53MUkybEI4Z2ExRGpBVmtHdE1KVnk2NlgwZzRZSDV3eHpYcTFjeXBKN3dtc3NNZDhEaVFFcDlyXzhEanlDM0h3UzM3N2cxZHkwcVJzdkZmQjVHcldVMXBqc3ZKOHhfOWxNbWpMQ2Z4YkhlZ3VDRFJaYS1KcWcxaTdqdw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/united-states/fatal-us-mosque-shooting-follows-twisted-pattern-of-livestreaming-attacks": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejU0cTZidzZwQmswWnF6Mm5PV3NtenV2QmtVbzB3LVpyeXZDMmpFcVJzYlljeXBXWW9aT1o2M0hJYXNscnRUdnQ0TG5pa0twcHpBNnRvalJicGdLUWdJVG41bUo3MWpvZXhyX3NIdXJHZjlOaXVLYUFpakRNdHY2T3Q5YmZ0TG1vMGxFaEpJOGNOSWR4Y3JNZVpubUFfb2xlTG1IUWZXb29tamc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnZ2LVNsb1FGTmJVMUxNVHdsWmw2Ul9sel9VaHJUWFhXVzZjSkM4enJhN0JlOWdpaTQxQ0gtTjAzZ1V0QjcwNHFLb0xGOHdzcnpvWEdOOU5kZ2FXd2twd2dwX0s4cEZZS20wcjBSTDJsdXpqUWVtM21rSlFqcENOSThxaGxHdXUwWng4NTh4bFdBZzVJeFJRM2pIeThtdw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbW1NeGVxZWQteFlLVkJLeDk3WDA0Z1hsN2cwR1RrRVAwUmtMZmJ1Y3ZhMjZPZUxpc2Y4NDdETk1ESFcydGRMMlA5bkkwU1hSeExzcG9sXzRjOG90bnp0NEhITS1CeWIwSXh6V2k5cDJZbmd1UmhsRXNrZmNpYWJBWmtGRzFOdlF4NC1xMkdqakpHbEgyNUtidTFSRWNiRFZmaU1n?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHAybXJQMk5pT3RwR0FEb2tzUHRkazVuUllhVm1LQjJoaHRyNEw4Tkh2M3NaSW92WUZiZnFOQWVWeWFueFE2ZHJaQ1JlNHd3WGdvWkpjUmxKWldVbjF2YTllNTh3RXNqUUROYUNKWG13aTJ4dEcxV1ZramRyNGdVc3ZObGhGbE5KSWx6a2JYV1h3UXBuMnVPUF9CNGF6Z1ExYkJNdzVCRHZqNFhNRklkWkJuZV84dDQ0ZUtCOTlKeGNjRzhybFVrR2VBOTI?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/general/3371630/hun-manet-sets-conditions-for-bilateral-maritime-talks-with-thailand": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeDhobllvZUJGZ1l3bXRlY1NYaUNPMzlEWXZheU5vMmxZMm90ZjRwMDNrUDRnMjhkQmctb043MXhUel9BczJDSEVVdzgyRUI2ZTR3cWd1aVlyRXExQkpYUDVQMHEtWm5IekNOWFBnSHE3djhyZWFGNFkwRkNRZ1FQMjM5My01Q3JYSmJtUkpZS2dxZUxYVmZtcklBLUc1aUQyMk5UdWFvcDNzamttZ1FYdDlCampOUHpqNmFZSG9oRDdYUDQzTGV2ZXBfb19hc2Zrd2xBdUhOTHN5Nnl4X2dTOGxXZWxsSnFRd2tacXhvZzZQZ2VyMVZWT3ZDWmZQNkhibkNjbWthdUsteFpabXJ3?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmxmcnFpLVVUUTFMS3lqVW41RjJ4anBiQU0weDl1NmlPaHdYT3pvalNia3E1Z3l2UzhDM184M2hSUE9Ma05wbzZlb3otc2NWaUV3RGQzeFpNdmZVc2QtRUstXzg4cVVlXzN0QUlIbko1UnFzSmNPLTJrSEtzenQwME96enVqdw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+        "image": "https://www.google.com/s2/favicons?domain=politico.eu&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/mnd-tutor/mnd-tutor-powerful-women/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXpHSVQ2TzY2R21zM3NtSG5ldGNubmltc1BOdlAxOHBYanJjTmxYZWU5amhkYm84NVU5dE1fLWp5Q05GcFV5dmFHaGE4MGdCa2JvWVEzMFlmaWJrdklwMTBCS2hxZU5qdDFtblJFS0YwbUJHeW56NzZGSDhhSm5yN2M2ZW52cWl3a0xETW1ueXNRRk81TGx6SFNnMTd1MnQwVXJEdU42S2ZVdjNUc21ucHFsekFJWHUtU2dKbEVLdVVCaWYybVYxRDE5cWJqei1oVWt6QUN1c3dRZVZ6WkpzZ3NEY3JaMTNQRjBV0gHwAUFVX3lxTE1jTXZ5U0NsNFhHZ3Iwb0QySnBmS2d0NEV2OWlleF9lUkdhbnVtSWJZaHB3NnhaVVZOLThRTDRNN01rcmNWRjZxN3lNd2hUNzdoOVlYckxzRFV6Q2FuYjVoOWFFaEhyTWxnTk1EZzRRMVd5ajduWUdiRE5IdFJGOFZqWmthZ1BJTWZmc1NXamRWQ19fclE5dUtmcC1HV2RWVFM5cW96N2NsUWtyeHc1ZGtOdlNRakxjWHVkdHQ3QUszakhOQ25iZXBNc1FkUVVoVlVOcVU5b1hwT1dXbjZjSFJkRS1vZElQLXVpQ2txbElacw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.channelnewsasia.com/sport/como-close-in-serie-leaders-comeback-win-over-bologna-6712526": {
+        "image": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTUNyQmJkRkxxaHEzR3hXcEdISHRfeUdMc2ZLZldaaVpKaEtzcFZDWnlQNnQ4ZlpxRHhYOWZyN0pZWWVjakJsUzdoRC12T1RfeFV2TzY2elRQbnBQRXowR2RIS21DSzFkekdiV01mVnhSNkJXVVRxa1RBR2hQdjdWWFJ3U21KUWJ0TjF0WEN1X05iSjZ4b3ZlT1ZVdVRSZUZDVkRqam9waUZFQl9hYmFPOHVHMVR5aHNtVkNMd1pyLUQyOWdWVW0zdGFaZXBwLTVwNThwYVZhRmJrTzBz?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmRwaXNWdy1maS12ZVlEWVJOUHRfWm1FbjhXQW4tRmlPQUttX296eWZJWXgtVEJBcUxXYWNPbnAzelRiVFRxWkRVd2t0Zlc2S2JPVVFUM3luM21MdmZ4SXlQRTFtNEdXTlFvaWRtdGJGRlFpZjZ4bGJtTE9yWWluLUNjNHpkYmdPcnlpWmZTeG8xUkJrWFNxU3o5TzZYME9tcFE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWDlzS3NhRjYybFMtVkFYTF9CYmFWMndkZHBaOWpjamtYd2hoOU4wWG5qczhCcGtzQ2RCWExWMlU5b0xPRF8yWGVtdmJNdE5lZEJxRXMzel9PZDU1N2hqaDBhOTFaRkppSmNNdnNyX19BMWJfZDk5VmM1TUpNbGFwbWROdlFQbE9FVjNhZXB4QzNaTE1DMUFzM1I3UjRieU5YQzNTLXJGNGFaNWhTalNHZGpWczF1MmJqbkYzR2hLV3ZwTlFNS2pPUFAwQjNkM0MxRFpV?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/news/mexico-week-review-minimum-wage-hike-guadalupan-pilgrims/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimwJBVV95cUxOUk9xWHFIUTQ2cXk5emtjSERCYmJUUGI1aE9Va2dwRVZmR3BZNC1xYm1PYkN0ejdiMVdtOW8xdjBZRkhEMnc4emtmSGVZYll1Qk9NckIyaEU3cUpjbFNYZlpzcmFMUkpzS01La2Vyd0EzVDBZRXI4bzZDZUp3WWJTNXF1ME9wYktXUHprMHdsTlNrNjZOYW1nZjZkUXpHNFVSdk80dHViQ29QUlVsem95UUpDZW1DUGZoVS1lRkhPVkgzbGEycmJNWjFicEpPVnJsa3ZuV09tMXItekhkRHEzUmdkemtadnpHUzZDR1F3a1l0d0xYSmJuWXU2VGJ4Y1pEY1MyZlczcnoydm1JelRHbTVoVjVLWXlQNDZB?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR2F0Z0w5ZkplMUR5VG5WRGdVYTlLbGhvWmVBR094Vno0TFFvYkkzM3JlckFod2d5V25OSm1nQV9ya0FqdlRiNDRtVFNaX3dJalA4cmtBTXVHb1JBUllhaC1hU1V3a1JEUDRLblBINlQ4WUFuSktxX3FRMjl2SWlacmI4aDFKMHg0b2fSAYwBQVVfeXFMUEQ1TGNEUkxOYllpaFdrOFZUTXFrTV9KSU8tb2Z6MjlhdnNmTUppWGxJTktkYkFqN3ZmbTQ4MU1SUDU4YXVGeVBQOWVvWFBlekFWTVVjb3ZzSUkwZGFLbzZkbk9ka1JyX05QODI3S2VJNFN2NHJ5bWhzME8xU1h0VlNJN241dmhWYmhGcTM?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnFRWlFTeXZrMExmd2xmc185MFVzSk5QU1N6UjdpZE9XNGRrTnZJTGh3Y3Q1NV9kV3ViUjV5Q2xOaW96SE1WbTcxUTB5bGI5My1nU0FDbGNYTzZSbVY5VFNLc1A5QXhqRDFyams0UURoczNSUlZCdE4yUjFPVnBOdTVXUjNrRWJBbXFFc210TmcwT3R2NkE2ZUdYSXczcExQTjJPN2pjMmF5Y3JvZ08zZ01tM0IwMy1LR3fSAb8BQVVfeXFMTkR2WGNLMWluSTRXTlZSLWgwWTRmbm5tdEtpQzQ4Z1R1eDFFdExCUUhpTTR0dmswMjlaVE8wVFhwT1NNTVp6OUxqQlBjMzRmY0xLVkFVYzRpWDZwdi00aURrR0VMR1E2ZmZrWDdseUdYSlNQbnR3UlRYenVQYUdVeEhqX28zNHJtS2RvTjZLdGc4TW9MWnQwSVMxbHZGZ0FROXlFR3g2UFV3UHJmZmZFaTZzbVZTNUd2dEN4V085SUE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
