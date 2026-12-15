@@ -217648,5 +217648,239 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/movies/movie-news/europe-making-more-films-but-fewer-la-bola-negra-level-hits-1236777116/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": {
+        "image": "https://www.google.com/s2/favicons?domain=theverge.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-optimistic-of-higher-market-presence-in-the-us-with-trade-agreement/article71819353.ece": {
+        "image": "https://www.google.com/s2/favicons?domain=thehindu.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.politico.eu/article/donald-trump-sanctions-icc-european-banking-lifeline/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+        "image": "https://www.google.com/s2/favicons?domain=politico.eu&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://allafrica.com/stories/202612150559.html": {
+        "image": "https://www.google.com/s2/favicons?domain=allafrica.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipwJBVV95cUxOeTBmMm5rd053dExVeFJ0alZJd2E1d2V3ZGpKMk9nUkJBTFR3R2ZiN3JYSHFkOTJCZEtGSG1DcWszNW92OWtMa3Y2Um5WRnlXRklUTk9GcVNvaWczME5PUTZYWGlnck1hYVl4NW13VUJNbGV5cnRidDA4c2RDMVlFUm83SGhtMkZVbWhBWG1BX1A2d0plakJsR0JLTmozSFJOZVdJUmFzV2N6RkdvTTE2X2llUFlSdlpFRENnOTVWWEVJV29Tb2E0bTZuRHVkVjJxTklVZlNZR2JHdnNOTDViZEJnNGEzaHR6aGtnOFA3aVV1dHZuQkxwd3JYQWxDU2ZsbFJzZVlXMVFhejYyUC1PeFROR3hXY01fWVRWTk1vUlNYNV9lNUZB?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMVlZNm1sSmtpd19sSWNtYzdWNzJxUWdVMEQ1NW5SYktFTmZIN3Q0QTB2ZENsUFl3cnNlTXp5akRUOGE2R1NFZHM4LVBqZm5yclRIWEZTZDdFdjJpR3RrUmNrb1ZsMGdNemwxejR1ZzMtRzNhbkR1MmJ2Q1JJRUU1STVVMjBRZHd3UThvNw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXN0TmxRWWNpMjhyb0lVNlp0RllNMzVPMjBuRHBXMFV3Q1psdXNkMXNmaUZzRkYzczNoUXl3OHlVVmszLTJjOXNiam1ZUkJpcWNCek1ZWjliQWdHd0I2Wm9VS01wQ1FLQzd0QmJYbHNNd09yTUM5UXVrVXJGMWkyQzJmaWlYb1B0UTAtelFjUFhic2JNR2MtRTZVbVI?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZVo5TDRUbzhUTmd3d3BtZnlDUDJjX2Ruc0ZZbEtiZXloTl9PdHRuQXJ1elJQVEExWExPUmk2V0x4Z0V6SGJHVXhGa0hnMF9hRVRPZEc1anljaWE5T05uNUo4VnhTemsyeEZYUzNVU2EwSFFDd2xPcHVRcGJxcHBiZ2xPejVXaGxhRHp4VkhfdDBfalRxM004a2c3Ymg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRDZFUEhoUkgwWjlyc1A3RlVjSWpsTC1raDAtekZjaVBmUDJxU3daVXZxZFc3aUV4eHVZVUtINzhNME1QaU41WGh0YmtWXy0wS3NsMDBCYTU0OVFtejNYQW5IemgwVTlKREZnZjhIMGIzSWhXOFByYi0tNGs2WnhSUklra0cxXzFNZDVhUGN3WkFrMDBEbzRFWlVXUklyTVMtT0lybVFZcnpEdFZJWUpTMzhOREdFNmR4Ulc5REswS2VaSmVDUVNxUS1qTnhkTGJ4ekVfUGx4X0tsRUczaGFQVFZGYkV5T3IxTFHSAe8BQVVfeXFMTUdZS3UyNmVNRWZRN2kxUUFreFN6LVEwTXJ4dEpOUTV5RVdvdjdwWXc3ZzRuOWdPaFZ1MjBRTGQzMFpFelE2SjBJM2JGUjRsaXh6SVRjVHNteE4wMWp0QXktcEVqUTNEQXByS2xoVlVnQUZLb21fNS1PTmQyUkZzUUJua3RKVkFVVjIyWmlsV0xfQTgyd0IyMUN5c0FBcmxabDJDMUZZSlFBdGIzSU9aemJrY0k0dUFoT2l4cy1vZEtDUklQX0U5OENsck5SeW9xNUxhMXV2aHNOUFRnTm05X2tsSndUMTdlcnR5NjIyLTg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLVMxUnRNR3ZiVm1iN1BLa1lHN3BFbXNWUXUwS3VxTnRlZHZDNmJDOHVDUjh2SUxxZ0JjVlNrU2djUDh1TEwyQmROcXpNYUx4TGlzcjhfYjlRMGhUS2VtQjNiUk5odG4wMlEwM0V3LUtlS0hjVVdKOUEwdjhvQWpqSzdScnJaanowaVhOdmFhY29jR1Y3WXZzVWV3QW40Ml9ock4yazJ6LTZQLVVVZ3p5TGRnUzVjTzZzVnNxcHgyakxFbWhLclhqTkhlQQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGxWRWpyNkFGcWtoSC1ORDBuY1pJeE1lYzBUZnJqS2dSWXhNdmdBMkVLN1dXZ1VRWUxwVWpMb2FvelFFRFMtVkIwMXNxTXRFOGtxUUFtdjVIampVYlptVWpwTENuRVljTmlCS3lqVEU5a1U3cHVyQmxVU0ZPSU0xc3lLTWNTQ1I0b3ZXR0RmQ21WSW9oc3FqTDZCdl9BRG9XTGl0eUplaGNGam5TVjhtdkZjb2c5ZHc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTFjV2ZyLVVXcXo1SXNqUTMzUXhLQWZMazl3OURTTFN4ckZ3Tmg5LXpEUEpPLTJtN0pySVh4Mnk2Z19MSzB0UE5fYTFRai0tcThQNlVCYVFFTnV6MExscTZXb2taVFV5bUNqT0d6azJBRDhsclNPVkpzN1FCT01kRlhlR0JQZlRXek9NdWFRc1c?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.rollingstone.com/politics/politics-features/trump-g20-doral-ethical-nightmare-1235676294/": {
+        "image": "https://www.google.com/s2/favicons?domain=rollingstone.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWlpFLVpRcGRINkdDeklvc2dmOHNLNTk5WHBMNUtPVG1mTGFGU0tOOEl6TEk1U3FMalhBVWFMYk1uYllBZW9Jb1VxQzZ2U2VzUzEyOUpmcF9NdjNBcmIwQ1BlNjlTRkF5TEdIUGNGbjBBS2V6RGtKc1VxT3FmX2IyMmFwbDZpOE4yU0otdEVPZDRvcHNBODRvY0tfd0xkU1FiYi02TTlZZDRfUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWRMazdLZzJYZkhtdGl6S1BpT1NNTEdoT2RqOGN0a0pJblE2OWF4dC1TLWp4R3FwVlVWd2h2S0FjTWI1WTd3N3BfcmlRWFoyaktXOG1JWUdyQkZMOXk2WmN1TW9yMEpDTlMyVVRpRXZvelBISTgxNEtDTFZaWFQ3cGI0OU9ZbVlTNUVzMktOeXlDVWtTaXB5a2Q0WThhTjRacXgyNlM5QmRYSmNCd2fSAbMBQVVfeXFMTm9LNFNGYU5feXZaNTdGLUNXamdmV0xJbVNTWDktSmlGMHRQc0NIYUZiTlVOM2g3czRQOURNNjZiOFR2TVBXaXpFdHdSN2xETUFrNW1ENlhvX05IMU1DcmFwWWtORk5jTlhnY28tMjl0dDJQcWdydHJELTF2TndtWml2Q2MwUzdPcThvdW5QNkdHYVEwQy1tSm9hSEJqNDNGcGJtVHluRl9XUEtwcll0NDY3dDg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/politics/3372969/divided-prachachat-party-votes-to-quit-coalition": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.channelnewsasia.com/sport/cricket-closer-brisbane-2032-inclusion-golf-field-hockey-miss-cut-6718246": {
+        "image": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/politics/gen-z-sheinbaum-same-familiar-problems/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFFiTjZsNzVfa3EtYlF5dDEyWXpCby1WNm5ob1VSZUV3SDQ3aFVwc3dOaUtpeUhWRVZMak9wR1ZnQW5VdXNnX2EzYXlRUmp4M2UxRkwxeF9tX01KQTFEejUtLXdUdUZZWUZULXVPVGRDYWRaSEE0U2ZPT0Q1bnhyeXdSdTQwbTZZZmdXQTZlQ2tjWjB1UTA0?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSHhBRWczaWp6bGxHeEk0Tk5BNzBnLVJpN1RxRllCSVAxeFFBQ1Z1aWx2aUwyclVzaHJVbmxVTTA3V0RWVXpUZ1ZXZW0xR0lXdDdQTDZDVlVqWlNSSWx3X3lCZlZZNy1nekxnS1dZd0dNWlkyUFFPYkpvLWh4RU8teXZJcmZ0ODlXRFJhYmVtZGNYYnoyRTIzUXhXRUk1Y3NwWTRKRVBGaFBwcWtkeGU2UDEyWmV1aU1PTXJvbHJwdVNnVVlmWVY3cnJ1OEptSjV6VHZRWloxdmJPUWxrVGdnMlFmYTM?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZVAzRTgtS0puRHk5QlFzMVgzLUxRN2M0SjNESE9TMzVpeUlvY3dQUEsyTVM2OHNTTWVVR1hndllKRTdNNVZFQzFSN1NjZnFCMTJnSWtkSG8tekFxcmlHWDRfRHAwUGRsRlhDQXh0OXlpTk11Q2tRaklHclBqUWFhSTBRV0Q0cGQzS3pzbnRfS1dKZk5WMlNzeTNjRk9ja1dOQk80Si0wbzJCU0VRV2ZvZVRiWHlpM2czVElXR1Ftc3RvZHp6bmfSAcsBQVVfeXFMTUNtdkRxV2EyTVFVQ3cyM0J3aDh3UlA5TUtDVXlTdE4zZjNsVWtZX0NZXzZKTzhCbW1fdUlDVHMwNGhYdXo1Y0xsaVVQSjJtODhZRXJOYjZ0Tzc2Z0ZmNGhDdm01dlZON2JIY2pRYkpjVWpFYnN0U2VDUFdXeGhBUWVwMExoYTM3RndkSVNlWm0xODQ4d2Zud1pOb1ZKXy1iZGduRlJSTkkwNW8wNU5jTmhnNFlWYXdIRmJVNUFQR0NNT0NJdHdDVnJuems?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2E2SmEza054RmJtWVRwZDRCcDg0T3I0TW5tMlM4aWloM3JWb1doSjJjLTZpcWp6V21PbmsxTkdFQmwxUElKLU4zb3RYbmtGb0FIWm1xdVJzU1dOQWNSd01NNHh1Y1NMbmo2bkN6cUZmUXRZMG9zX0tsWWl6MU44Y2I5b0podkpYdkRRd1NFMmxLbXNQcmxFdFNsM1JpcXFfUDNwanlSM0VnWkljUGs3RUw4Q1NEanR3SFd3NTZRTmxHdw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HQ3VrNTlNelluSDJaYnBBTE42b0sxWDZGNkVRcnhPTENhTDV2X1dsUFN5S3k3dzBwbF9wNTAzRnZBazV0?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXFmVFpXbmdmb1RfQ1VHSWwtczAzelczMm9QLTUxeWR3U3lMbGtaeFV1U3NWTTRfcGJEMGR4aTZhREF0TW5QRnhVRGRwQ0pvZHNYMHlkaDRlN3k4WG9ZSjBpWlNqOGFrbGNqOTNZMTk4WExEbHk4eGZlQzF2Y05QcEVRcWZkbDFXMkdOWmVVUlBkLWNJ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGNOLWx2LUlQR2NrdUI3Nl9xRjAyUUJJSy1vUVAxZmszd2hXQktOYmFHRnpsc01wX2liQkRPcFFSUEplSXk0c2RFVTJBZnR5UkRiSXJFQTJOeGF3LUllWkpRaVdFem1WdDdydE9NWmp5R0RraDNWei02ek1Zc2ZXbXVkNHNiaWhuSzdrQ1NhekQyN2owWi1FN19kdWtUQ0d5ZVE4Q3EtYWJUR1IyZjdDbEhDYWbSAboBQVVfeXFMUDN6WVZCcHBGeldxMUtJalN3N09iMlFZcUlfQ0RsVDhWa3NiVUktdWQ2WGlJUGtYTU5PbHNfWUEyOTBiSGR0c01XdnI4UlFXR242djJiRWxHOEdwTjBVdEJSbUd1V1JCU2t4SmwyckVBb3pVWGtXSHhUWkJWNUN6dkhuaWl1M2UwRXhyQ3BpM0xGeFV3QkRKT1dEUXVZQ28taG1KcG80YlVRZURhcEZDdi1XdVhaNjlKdXhn?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ibmluUHhxSk0wZXZCNHpSTnhuMjlzc29kelRtcjlKWnZvMy1DT2taRkd1WC1PUVhYdHB1YVFPNXp4NHo5c1pSLUpvTHU3NTBvUEdkaS1CZzlzWFNzaWpuOVpuRkVLN2dhQVNSSlNjYw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUYwTHVfbUFFN2NSQm5BNmw0c0lRakt2dmtXWGEzMHNhc1ZZZTQ2SHRwWm9ySXkxVnNXemc4dnp1c200a2o2RS15YnhFdlJnZEItamhhd0pVa1VzcmlpMTEtOGxTYk13ckJhTVZZR1l3MDBzZW1ZLTlpZ2hkVmdRNmYwSEk3WVFsbW0zVGFFWnN4ZERu?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/": {
+        "image": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUtQQktGY3h5VjVvUGkycWgyZnZTZldTMFk2RjZDUGJXWE9fWFpzY0xXRGFzQ0k2R0ltOTUtSkNsUC1TMXBicGVjQ0Etd3BZaXhIV1ZoWWVRdUdNMG5JVnJwZmtibHpZb1NSdlVaQWw1blp2QlE1akNCOWFXRUFJeFlSLUFZR2xiZUNrdG95T0xpcFVQNWFyem5GRG8?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT1dCZHg4ck8yMHJ6SG54cTRQaVNQZG1lM1J5ODZhQVFCaTVka0czUFllUTJUcm5RT29MNjhWMEZjT0ZhLTRuMkFvVVhka3dzZDZ0dkNPeldDamN0b0ktTExYMlpNVnRrZkN4dEdjTUp3RUhXb0lpVmQwN2xqZ0dxRVdpdXhEcGV3VjctRDU4c2NkYV92QW5YamZjOHcwZzBhTGpHT3B3TFpwMlFpZGx2cWlwaVdqOVBFWHZLSXpkLWtLMEFO?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
