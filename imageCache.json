@@ -219850,5 +219850,215 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-18/jd-sports-ceo-on-shopping-trends-retail-outlook-video": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/business/business-news/head-sag-aftra-communications-transitions-advisory-role-1236780442/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+        "image": "https://www.google.com/s2/favicons?domain=politico.eu&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnN3a3lUaE9IT1pvTGtLREd5WWhJR3A5X2I2dXlPMHVzdnNERjJra3JRU1I2TjM4MEJVX2szdHVmQWV3T1RPbGxiVXBmWkFQSHRaRHBZUHAtSnd3TVhOTlFzblFmT0tBSXFFVzN6QXN4eTYydmxYTEpzXzMyWDBOX0RR?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbXp1ekRnNjRmdXV2STh5WGk0VUVqYmdBOXduVG5CWlFyRl85UUdodWltdVVVemRpWktHSU9SNUFBU2dpQmFVTTBIWkdEWXdQbmF1ZVZsZkswZ0g4aGRVSzlINXhPcndqRUlsRWJsRXlKSk9SbUpfQUtvT2ZNZFRBOEFfMDJLTzlMLVVqc1hsUWM4a2RITVZDN1pGU2lhWTQ1bmI4bjI0TnJ0OFFkXzFtZnE0bi1lWnRTSVF3TThUSmxfV3ZTZ0lFbE5rU2lzQXNLVWI1aWM0TdIB3AFBVV95cUxPREZXa1JrVXlSbk8zYVVSLTlYU0c1cnhzVlFKSWJCRHRheXB2Q3dxVWRTeFZfd181TkpTZDI0Y29DM3cyekstaUU2R282V3NSVnZOQWFNbUttNnZ2dFJvWVMtWHNEUFEwNnI4SFJzSnExX3FUWFdIeC1YS2RGQS1LSENTYmdSMGpXNWU4X2VjVTBTQ1EtRVh3UWZCb1ppTEdTMjFWWkFMMnFXZmRibVZPTzFaVFJ3YVFmeTJfdEN5UDVOT2h1emRxRmFEd1MzOFhoMmRTc3NIZUNqdUNL?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QenZ2RmludklBWXZuSTZIdUJvWkFJQkRrTlZ6RExxUkMtTW8yM0ViT3JpS05zRm1CN2JIcVpSX20wMzRFR2JWdnNXX0RxRzNDUlhseENsRFJ2S3JDdzNmUGRIUklhejJubk4wX0NXdzNiZjY0RkRlLWNkaw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGlFV05Cay0tb2xmQnlfaHJ0dWNpejAzaVFZWmJuT01QaVFwakJNWFZaTFhraHFVbGk0MGFWQTJNTW5GZ1hNekpQUlVFbURpRUlQWk02WFJETU9uWU9DR05RMHFSWmhlT2xxM19WX0dFdHZvMFBUZWxpV3JBcDdPRFZvaks0YjE20gGcAUFVX3lxTFBCYi1tVGtKMzNMM1FTdS1sejdoZU1vc2Q4VHFsbE9ydWdVSDcyQ0pVcFBXaG80UUhMRUFPcVM1U2xpa3NaUUdZQXFUS0o2RFhqSDQyRzdKNHdnazRqZFhtQzA0ODF2TnZxOVdFa1ZHbEZuQjdZcEEybGJ4YzNVX3NvT0JPajlZbElGaW1XMDAzUHlCWEljYzFfcWRodg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-doc-questions-jc-chasez-britney-spears-1236780370/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXBGWTdlLVlnM2JRM2ZfTTRRbVFmdWxSREwtb0lKYnRhQ3ZnYVFJSVY5SklKSXZSVlIxQlg3aFo0VUUwWlVaemhzRlVsdDl4YmREWVBtRG1ER0dhMV9BTFdLNEpHR2haZWhRMTFMQzZjMGR6T1BISmhqa2Nib29jcEs0b0I1VFdjSTRjaW92ZlpWQWhpMEN2Z25CRmt5RXpIVmJqYnJ5Mlg1TmprNHllY0U0SWQ3UQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirAJBVV95cUxOUFg0dWNLcmd1SzJQWjBHOW9CbU5sQ2VnOXNtYV91WUJleVotaXotVGpVdU9BRmxiQmNRSmVPbllJU0pZTVJQX1hZb2NwdllLS2ZYcWxwWjl6SVVJbWJqRGRhemQwMGRVWHVIRzNKbVEtc2w3clRfanMtZHR1NVNNV0ZxZkotOTNJUDFEaHhuTlJaNDR6T2R4N2NZNU1tZzRWVGhBNENNaTNFeTJDZVhnY3NHR3NnZUdacDJaMFB4VWw5UjdDSUFuZVhoQzdwem5KckRNam1obGRTVGZPMGMwXzV5NXUzTzhBWkRrMGFmcHVWUi1PRzNyNTBVRnA2MVNtQnBSVWU3dXUzVzhxMnNJOHJ5bkdfYUJMVkI0S292VmFqODhYRWZNNDhHQTU?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQclliZDhDbE50Uy1zcEN0ZE9iWFRHanE5RkVkVEUxUkxpeDZVSmpCNFJ2T2VTVUtxU0Fjbnp3M1h4TVdtczhMS1YySDhyN2U5cEQwRDhJZTZFOWk1djZqZTlHWmhTRWxlVnpMV2VBcXNvZWdFSDRaaXRIaldRdkk4SUtmZWw3c0NpX0xITUYzUEtQbHNHSDVxRlMzVVBvemZaekhNWXJrb0RHNl9EWm5rdi1yaFNoaElKcm1XekNvQzBHaE80X3Zhak1qeks2aTAzU0lOZVZHM2ZyYVBFTkhwcEtaSVpMYk5xY2R0SWlWczludw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFloTnFHYVkwbVg3SFBFTHNxcXBOaWNoTkJYUUl2NDVDdHpiMEl4YTlpd1RaMlBCbWt3eGtidlFkQ3V2OEk1cTJfV2ROQlhORHVUT2lCYmVsSWZua2c1c0traXFmQmpCbjlPRXFIY08tSE1Qd2piSkNhSzRBcEdDUVIwWEJZT0h5ODB0bXItSUhMUG1vd1Q0?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YNm1aTmo0TnZLX3FUT2tyaEpCVktFNXJHRW8tRHBNQl9mQ19XY2tCbVRoYzJHMVFPSnZHZ2ttVjlMTmZMUnladFNlQlhuRzFsUEVxOW5HQ1Y2emQtczV5ZDBlNA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/": {
+        "image": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkltLWs5SUNJdUQtbjhfcTJTQ1phSnUzRmh1MDE1UURWaWgyT0NXdHJiemhGLUd4bXN3Nng0YkVuZXlDaGc0Y0N5bTZjYjZ0S3c2X0lBLWdLSi05b0piR1RLRXo4VTk5Yk9vMjdrZkY5bmRkbmJydUdiZnl6OTh5RnlXVzJ0T096MjBudHVOWXphU194LXQ3OF93R2pRNlVMcnJRTtIBqgFBVV95cUxPM1F6bVlsRVh6OW1qS2ZwOFdJSjljeF9TMzh1TnN2XzI3Y1JOVzlTdE10V2JDN0FfRlBOVWh2TGNjN25lQ2hZa25xcjB4U0tPSUw0S3ZFNHN4MDdQMjh5ZkNtTlBmVHFFQ0piaHl1RVFQdmpDTGZ4MGtKd0QwcS1rcVlwX0RPcFFNQ0lkSnVOZUNMZi1qeW4xeXFlakxrd0VaOGdVU2lDa3Z2dw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWXFBT2FJMFhabzZMMkxYQUhBb1BIc0lpWTd4cllNWWJHX1ZOYXRhblB1bTk5OGZ5c3lJWXZ3eFp1RUoyMUhmTlg0NEV1YkNJb2dFTEZ4ZjNRNHJtMzRhalNCa0NCRUt1NmFoYVlOTTFjZjRTMXJxQktweWFWWlZ4cldpOHhDX1hVS3BUcUZZd2FhRDNPblpua1B5NF9obzR1dm1Qc2xidVh5eGtSa19ENTBfRHBXOFIxeERNNl8wVkFfUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/baja-california-peninsula/baja-california-sur-expects-big-boost-tourists-winter-holidays-totaling-435000/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUE1HXzJKWEJlSzdJQjZtei1Sdk9sTnE0Q0dMbEUzRkh4NTB5V1pIYUc4YWZPTlJ6dWpqSmpCMklMMm5CbDBjQk9QSUVGRUFGWmxTYVRmeThOd0RIQlFDdWx2Wjlwb0d4U1BDdUgtT3ZvVkl0MmFDSFo2dWhLVGFDY1BtdmdoRk1hSTBnbGo2eUNYNDlCcE52clZCQTJYNllpZDhUQ2ZmYjdvRzA3OU1RODRXVDBoUU0zbXE2SENQY2Z2STRqMzRsODZkdnJrRldZak1SdHAxZjhLZWp5SWx6eGxXZTFBX3JNanRxV1Vtakt2eHN0OTRkVXRVX202Q0FkclI3N3U2TF9ZVlZnamRJUkdXX3VOSFVC?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2YxN2paQy1iQlF3Q1BLYWRSSm1kQ2hRbEIyMVJtSWxqSWZkaFpDZE1Dc28zYnAycFZaa2pSajA0OXhnVmRMQUFrVUxrdE1UVU04NFQyWVdSN3BsZ185WEczNGg0OGdzclFESU43bldrVTNQU01HVG5IM3NqME5vQW50c3hrT2VjTEF0MXFUYVo1a1dJRXB1bUFKZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BbkpyOUlnU19kdWxQeTktS29yMkpOak1WVjdXSURNQ2l1Ul9raFhpSXk3Wk1SaW5xOEo5SXRnRUhReFR1TFJFYk1BVXJ5dlZ6VEE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://allafrica.com/stories/202612180472.html": {
+        "image": "https://www.google.com/s2/favicons?domain=allafrica.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/general/3374880/pm-slams-phuket-officials": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/politics/yes-were-migrants-sheinbaum-honors-tigres-del-norte-international-migrants-day-fridays-mananera-recapped/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcU5FNUI5YzNfLTFwRUpROGU0eXFIM0dMRlBJeGRtODZ4TVVqb2tQVFlXQVBMaGYwdGRtdTFmbWZyVFZ1SGprQVRfb3BteEhSY29OVUVPN3FFaHpRaTJzUXk0ZFJCLW8xcC1HdVpfbVVUaUszYU8yalA0OVRkRTQ1MEFDWXZ0MHNuWU5aOFBFaXhGVnA0eFRmRzVUc1NnY1lhd08zcmo4YmtaeGxSREc2YVgyOC1pUk9BTHY1b01lLXgyb0NzLVl3STMxbkVjVHlXSWdBNkxaLTE2cmZRNWhhRU9B?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzNHWnRwQjUzVURTUmdlNXU1OTgyMWtJSUVud0QxMjJ0WXcyU3lUUklMcFVjOEV0R3lidjJyTF9ZR1dPNkphQWplWDJJVTBRbDNCdmpEdXFoX1A5X2xlVjJSYkFLbnpabmhUXzhLa0FKN2pzZFZLSFdtUzROU0NjNmRDRmRzLTVfMVRnRHJBOWc5N2IxU0tnZF9HcVpYOGdkb3JCcFlLOEw3VklE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVlUzMjljdDJEZ2Zua29YOEJ3RnF5eTJ2MkhrYjBDX2IwQzhWdmxDZzFvVUxMMWtNZ2xsaEpWM0xzcHdDQmJ3S1MyeVNuMTloOEZFb3ZmMEFOY21LZmdLNXRpS2FVT3FhVFcwS0k0SlYtSWI2ZlJXLWtIUnoxNEhWaU8xZ1hiRTAzOE5kRWRQTHprMUdkWnZKcXBQbndkc2hINDlLNmRpSHJNbjBKNEVSSl91TG1rOWpoMEpyMTd5R092Tzh1UGliMF84enAyNWdLV0tHcTBic2VqQkYyQ2dRTjhtMURvTGtudXFiSE14dkdubF9CN2c?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0V3V1BGQVpFQkJSdVpCU0ZEZHRWeTdNQ3BmQlV4dDRHa2IzWWxDcDVEOHFwdjZNQ1VfTkNHT01mZWZ4U3JXMzNXMEMzSmJGRzdncDVsQUZlTTBYN1pmVDhUYkljNnFSV056Tjh0VXNlT0s4WnF5UFdHSFBkSlMzTzZ1MnB6R29vVEJSZm5XYTBNX2kwcVhJZjZYZUNYLV9ISjhnNGZVTWwtRVBiRnNXdnRUN2dsNVlXNUE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
