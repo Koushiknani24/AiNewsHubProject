@@ -220060,5 +220060,125 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNemJYT2ZkWFpjVkVRUmdFN3ZWRmhjeFdCZ1Nsekh1eVZZYTdRZHBlVFBzN3l4NGgtTVZCbW9pWFVJdEpWVDdLTHVzQTN4NEJZRk5ub3FuLTJ2OXZmcUFFV21tdV9lQVVwSWUydGY4NXVob1lheVJrdmZZUUM0RGN5LW1lRnJ2dnNiRFBnWFVEaXJRenFxbHczMnlsNHR4bVgzbllsTzlad251NTdVVzd0U0ZVdlhHc19OaWlXMXBvRDJSWDNnVXd5a3VhQVVVQzU1aUJBSk9VVFQ4WDV3aE5wQ2RTOHVHWkRYdllDd1dya19jSTBOLWxFM1pGOXJodXdnTDZ6ZS13VThXWUU?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/united-states/court-deals-trump-setback-in-effort-to-ban-foreign-students-at-harvard": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece": {
+        "image": "https://www.google.com/s2/favicons?domain=thehindu.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/": {
+        "image": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/united-states/nvidia-board-consulted-us-national-security-officials-before-huangs-return": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/mexico-city-plus/puebla-unveils-electric-ecobus-system-complement-planned-ecocable-cars/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdzZZUkJ5ZGl4LU9ORVlOZ2J4MTczNU5qY3VpNEV4QWZVdDZFbF9qcmEwR0tSVUdGb1dFUEY1VHZ0T0ZKbDRVa29Qay1xT2RMMDU5bWFIT0tIYTlIRDRQWmN1cUJJd2tDelRTRGFCRWYzM19PX09vSHFwdGd0Q3pfMw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMGh0ellpMzBYYUZHQkJOb0dLb3Jncm9QSHdYeWxOUnNvZFhqTkhVNXlTbGpONU9CRzVmR0VuaWF0WDhUMFNVY0N1aGV4a01lR3FCOU1PdUhvMnRGemxQZjQyajlOU2JGeWZwbUVsRmk1eEJnWHhuMTN1bldhN2dhajhNeGNUd1VmeklaT1VBR3l1OWNXMGVKbXNNN3VvRDlMWWQybEhiVlVRR3JldjRFWXp1TlFObm8tVklQTlBMbVVlSzh4MklhWFl5OXYyYjZ4b2NYOVpkQ1RTQUkzSjAxQ3NlTQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVlMV19zUkQyc2loYUZudFVYbUFxdEduY0NyRGVnYlNic2VQMzJOMUZGUFZkczdUOXFvel9hNzY0dWdPMDRiWl90UVR6OW9Zd04xOTBsc2ZQQ1Q4emlxZ1JGX3RBRUVLZE9FYV9TbkhvejlJMUp0UEUyVjBwc012X0VKSGZTdXl3LWptdS0zOXBCWWszRmNIcVZ0Ty04UUZVZFFVMUtxUVo5WVJuQnpLZkhUNXlRQUE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/business/general/3375170/cybersecurity-push-for-everyday-devices": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOFZJYlpPdmx3MFRuaTBQRGpXeG9PYmhzeFNiVnBVRDctZkpKa2hudE5KMFVSdzdaLUVxNW1KRXR1X3EzUXNoUG9jMjlPRlJuODRUWk5BcVRGcTZEd2sxOFRaZ09lWEc0RG5IX3czUnV1cVp1cWxEaWRxQlZwQnIwV0VrWldEZFFxVnZudl9LYmxIRU4xamZTbEFMSHdnMGVSWGk2QkJB?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZWg1YmR0VXdWX1cwNU1DM1FkN2NxVzQ4V21tLTE0WUtyTl9kV0ZXczQwU1BKQmxWU0Q4NzBtRllLTTJIM2lYazVuOEFfT3pHY1hXanhTUmxvdTlnTERocUVvbjBTcHk3d3VtYmloTEtrbHp6RlZUZ2M5bjRMUHFjdmJrTGFweUpIUkJNcDZlaWo1d000anVZYmwzb1dfRzUwQTh5MVQyODFXRUg5QXhZckMwS1otZ9IBuwFBVV95cUxOdndGTHQwcGIzTTY0Q0ZOYVNQbG90bHEyZnQyV1hCMFJYazl4My1BekVwWWxiUUNSa1IzdUlxSWNzQzlWQkIyN2h0cVR2WFFsWHh3YnI0czBqeHhCWFJiMXZnNjNvZHF6UUZTTXdRRk5wdHBvQi1vWEhtY2NXVnQwSjhTcjFqazhnMWFqZmxCeXI3VXpzQjd0VkVhSmgwMU9JcHRBOEtCU000QnUtOGlpZUtRa1pZaVIzQ1BJ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbFUxU1JyZlAxMHktajUxRGpZblVuQWRCRWRpQ2x5R3A4emZvZklkVTdsb3pHblFOYlZXNEJmeUJXcU9OV1pzanRwUUYweVdUMktKQ0RZV2RkeVEyZ003UW5BYmdqN1V3TmpCWlR2ZTljdl81VG92NUlMMEx6R01CNkE1TEhGTzJJS1dF?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/news/holiday-fireworks-kill-kangaroo-queretaro-animal-sanctuary-sicken-2-others/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XeERfV3hJM01LYm9RMGJoXzJEVmRuN2x2TUw0OGdwVlBkQVQ4M01TcmtMN2VjM0x4TFdCUkRIZ09HWkluVUgxOGEwOFZFMlhsU2JZSkxOaG1WV25HR3UzQmxsZmQ4Ukotd05mYXZPSDFBaGh5MGhJbS15V1o?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2NjNua09wWGNFaFNMb0xQX29qaFpjb0ZSam1CQTVsMFpCZ20xNnBqbF9EbTRzQ2x2WnJ2M2hPbzZpUFZGY0tuN3EtRDRNdGJwNHc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmkxc01pdXM1Y0hya2pIdnlRQmhIT3E1Y083czNzblgwUlhoTVI4N3gtRVBSSUZXRXhaQzhBdFlFdnFiWUZiVDNnTVM3ZTkzSWdYaC1Ed1V6LU1DZG9kQlVUdGFHUWpLOTJhdllrX25ESUx6SEh6bVg2VGxHUjRKVmtHMmJaUmgwaDNUNkp2bnJSWTdyNjJHLVNuU2hrZF93aUHSAbwBQVVfeXFMUHRNSTNSbXE5cnFKTm5HZlFjOE5yRElfem5SQ25Lc3NUQV84M01XQ1V1cVpqQVJfV3hNNEtxajczUDdlTUZBdmpjSko1b0ZTaFhtaGlCcEgwdWxoY2w0VVJCNlNyOXQ2WDl1MnkzVjVyNTBNQVpCLWZHU18xV3lpcUhnbXRYUGg5OF9rNEVVWHlUdUUtNnpSV0FzcUNOXy1WS0wyZU5wbDRIY0VGR3YyUXZxZ0pBREpsQTNNMGk?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR0REeno1RFphSEc0MVIyaUpPZENyNExhOEwzc2ZsczBHOTRDa0NfRS1QcS1DOUtya0JIelhtUGYyNUdOZW9uWEVvOEZYVldhSTJaUmJjTUdTcVlVR3d1Z3IzMTdJWU5kRUZLaTVHdm1Bc0ZERUZ6WS10dmFpaVhhMWtReE1sMmlqVDB3UEVpTm9CazJPT1Z3dlJrUk5GbERRVUhlUkF1Y0txTEdTcVVkWl9aUkxNWUFxQWllVWRNeGRrR2Fvc3NWSg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
