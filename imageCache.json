@@ -220576,5 +220576,101 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
+        "image": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/newborn-baby-dies-from-cold-in-gaza-says-health-ministry": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxObmkzNjhxYzVEXzBzeW5DdC02cFlkM1RKQ29pVVo2SUlJOGUyZFRNc0Y3bW5jQXNRNW05SEJmNXN4bGVxQjFhTm1wVWo4TUpnUmZ2TllTa0lveV9uTUFvQzVaTi1sTmFNdnVaNXgzM0NIMGJpUUNDdnVHZkp3WjEtdWNHUkVOVUhUUDNwWGdHeXliRW1RTGVfbU4zVmc3aFJLal9ua3o0T0xWS1RZNHRFMlRTamtVTHhWWFZSUVVFaWs0azZPa0E?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/lifestyle/getting-married-next-year/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlVmM3lseHg2RkhCU0M4ZWc5U2ZIRG9PTDV5U2hSX0NkNTU1eUsyeWIwcFYydEV0SEVtVDl6LXdTTko4ZGJpT0V5aVd4YW9RRHZlNTR6UTB1THRkbkpCR25CekdCelJ0LWNIX3BFdy1CYXFrRlBHRDNQNTNjNkZBMVlLdmV2Y1BFMTFZaGQ3djNka2ZJ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb0pmc1QzYXE0cjRuTlVpU3BJTFJ1UThOLW1HaENjR2MwaC03bWRCR041SXQtWHdXM3JsS2RaRnctU3NyakdpUDAycm1JQTVpbDVza3l1dDUwSVo1NEtBc0wwWFJycXZjODdDUWIwRjUzNkNNMHpEMTcxN25IQXFITmxJQm1iZGpVZWI5Ukw1Q0tSY1pfLS1LMFhR?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44a25oeHBjdmxZV0VTTF9tQ2ZaZzVXMDAtNzYyWWdGYWRMVF83QWprcEdqU2tibThiX2Zn?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2trRjNyMjlZVHNjMGJQMkI1UkFxUFNWNllrYjFfbFY1c1BzTjgzenZ0Q3Jlb0g5elh6R1BuX0xiNzMyaFprdTBQMU41bG9aTGM0LVFiaUJoQjFHYW1Wc3FfRUFkLVR5WjVsakp5Wm5CQnFKVmdxUFk0UTFCV0hsN3R6eFkteVZhWUJ5c1ptN0hpTGZRVU83OUtudFloNlZzMUd0NWNkc0JXOTBK?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/mnd-intelligence/mnd-news-quiz-week-december-19th/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.channelnewsasia.com/sport/leeds-flying-high-festive-fixtures-after-calvert-lewin-double-6727451": {
+        "image": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNendTWUJ2VURoX2VOU2h3Y1ZvNVhsbEZaM2xmWHh3UE95Q0xBdnhxMDZtRURyQ05rQW1uZFloWXpDUXFFVzJKTFp5OVBxYm56cDQ4dWdjWnBXaFVqQm5Fbm91Tm1oY3JOVVFqT1BzVWhEUGpDWDBaZkhVTUFJUTN6RW83MklWZl93bEpsLURDdjluUWpzcnlEUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWkVuTzROa2YxLWEyNGdjbTdPVU56S3NVeFljdURqMUJYMWJid1NQSzNrQW9vU0s5VTVmcDV2MWRtMldVNDh6NmlhcWlnRzdxbGItX0UycF8wUEtBbHg5RGRldDJnYUVJN01oaGZQbnZmQl9UMllGMWlzY3NnU1ZuY25JWEJHdlhrRE8zTFJ4WDFJQnAtV3hqSTlpekFPMDVPREI2Y3Rkc0VuRVZfZWhGZGVRbXZabWxEWlJMQ3RrWVBDcGZmZXJKTUtUYjM4cHFpY0VvQUhKbXdQSEZER2VIcFRKanFzbXBXTU5VcHFLME9YbFNPLTNUVkdveC1fdFBaUWhuMA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
