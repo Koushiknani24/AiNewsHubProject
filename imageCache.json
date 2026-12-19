@@ -220306,5 +220306,149 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxQSFdVaHZldHFIMXZHZzhVNTJjWE84em5wTUJvNWhFbkdyYVNPZmVtX0ZRaDV0QVU4cm9YV3FxSE1FNzBCOWExTDQ0Znl3ZHVVRnJ0T2JwYUtGZklSWkVxRm1oa3hjUTgxRW9fNHJsTzJlMlEtRFc1NnBmUjFEY29iMk9pWGRZVTRZZ3REeFEtbkpZZ19vaS1sMFp5TXR1aU5DVm5jUW1nNlEwSWsxbzQwNG5uekxhVjNZQVB2Z3dQZFljOVhiZzd6WUxGQkw1UWtLU1kwY2owSW5zT19GRGI2T3hCbFhGMGJwbk1FSUFra0dORVBrTDR6UGhVVUlFb0JLNndkZFZHLXBmSnpYUUtXUDF1aHlwYm0xZXFtRzNRRWM?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabias-jazan-region-no-saudi-confirmation": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html": {
+        "image": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/podcasts/trading-places-podcast-director-luis-quintero/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/politics/morena-party-social-spending-buying-votes-sheinbaum/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXd6M0xLbEg3R194cEdhRFNPZXA2SXVDWVEySFA4WkJvbTVnaGV0M3ZlWUdzLUpqM2ZLekZCRVVBeldObkIxNFBxdUxyUy0zTWZ4aHU4N0R2bmcxRkViQnF1VTJDTFdCckdtR3ZnX3J2d2JrMThlWVVLNVBNVm15RDhNS0hYS0s0VnJQeE9hUEp4NUtuYWdlaENya3E3eU8tcjN5Yl9aQXZLUDlueDN5OUxvRU5mdFZ0MzJSYm1faXlWUdIBwgFBVV95cUxQaThEeFdIX2ZiN2ZJOTZSOENaeWRzNF9YQ1IxRDFWNi1na0NGczZhTzg3a19MRWxQZ3FKSk1KZTh4Qm1Qcmw2TWcwNm1TMkZKRmFob2xlUDhJZHl1SXZ0Tm40SXRuX296OXY0dU5vbmdCbWNManZrU0dOU1o2VkhzVzFQeldQVEhidjY2X3VHS2dqOUJQY1l5UEtfTno4cVpqYXU5Wi1iRlFILURSUGxTMlFmdHNyc2d1cUVhMzczdk9XZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY09HcmprbndRb0FBcUxfQ2ljU0hKTXlUbzdsY3hWaFczWjlieVFPR1VuQ1VYZHF6azFua1g3V2NfeFJLSk1sY3JkYjJVM201bS1RMTc5Sk9LUmM4UHV0S25KZFpyNEZ5VU5QWnNjLW1kdE9oWEFNaUYzUVo1YVhsZmZ6Rmo5Q1BsaFVZNll3cjE2VTNncEozRmxSVmFZV0pVZUE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGt4M0NDMzFPZnRXd1ljX0huWlU1YUgtdWpQbDBibl9ISWFFajlTbG84WWVHMHN1X09tQzFxWC1tb2EzS3piQ2QyYkoxWkFzeGV1bFRNOGNqX3ZxbldSX1ZTa2NXQnpXaGNFYmNOdTllQzZLeXVEV2NkZnZBTnJaU2tta1oySS1MODYyYzdKbUpSdGRmNTB3VTlSYW10WEFR?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOEl3b2dqWVpFNVZpOXRlRGdrLVdTa2ZVdWF0djNrcnh0TlBYUlR2dXBXbGJRWGNqWm05bU9zLTE1Z1REMUR3LXVfOHpySXJCWVFqdjVvb1RyS0JRQWNrN3Y1aGxsN29IdkdTN0ktT1dNcHJnbUp3UXhkNVB0bE1Nb0hvT2ZxXy1hOEtIcFB5aXhFcnJfTU1wWGZ6UlFySDRPZmp0NDIyVFBNbDBkU1R3ZmpSLU1GTHlO?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/general/3375324/army-colonel-in-hospital-drug-fraud-case-reinstated": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.channelnewsasia.com/sport/alpine-skiing-world-cup-speed-races-cancelled-due-bad-weather-6727121": {
+        "image": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026": {
+        "image": "https://www.google.com/s2/favicons?domain=theverge.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/europe/german-chancellor-marks-attack-anniversary-with-vow-to-protect-christmas-markets": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnh0U2JHSTJoVkFONTYteXVhcTR4OHVfSWF3UDZodF9SbS1xUm45WXhUdUJsTmdqdExRbkpvMHZ5M3c1LXIyNEhpMGp5czRBR1JtQXlhNlJsV2VZLVFLZ2tybG94Q0lUVjB5TzcyLTdfWGFZeWd5Q2otNGZxS1Qzc1RocXdCQjdnc1pnX2RDWVZ6NE9Uc1dpaFd2aVJXNlU?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZ01FNmk3MjBncXNHVGRjWC1rZVJXeDhHNlRQNFRreWZqT3lVREpaTlRFcERrckhxU1JRTHZDRjlXVUZGWHRtT3lLTnZCQjZFcHY2T3hKT3hyY0dLZkJZTnMzZ2JFMm5tOERieWFidWtDQXQ4bnUtbGFubHhrZTYwZml1dFJnVk1aMmZzZ2RfSEFBaE9rSWQteU9jTVoydjFHbXRnWHZCaW9IV2Q2Z0xNSVlvUHZGVW8wQUYwUWxTbU1QV1ZFUXhtNkRCQmZZMTVha1NPaXBOLWtkTnZ6Yi04ZlNUSdIB6AFBVV95cUxPenRXMG9nSmpqUGUzTmVPV20yZ0R3VHB6Rm4wQ2FLYWdXZ3hKaVl3UTRzNERtaWFqMnJCVXJjZHROTGxwZmhJUk9KNUpJcDg0VzlZR2RzcWROd3RoVW5GVG5fYURJSXhscHZhZVpvcHB4d29XYnpPcWxJcDE3QW1PTVp5bWMzV01WdGxzbkVnZ2tVdGxoTUNJdmE3aEk0VzBhM3hRc0VhQ1hsRnNMUFc4TlpqaFJYYkxRc0dQaEp3SldrRU9LUVhlZ0NINjhqcFozOXQzUU9HMU5RTzM3R3ZjOWp6dlhvWUNr?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tbjVLRVJfVUh0bzEwX0hlZmNRcXRrZWlNdnhJbjZOR1BnTUU1Ni1EcVI5TzJyYUliakw2a0IxTHlSai1Eam9WaHBybmRyblpoMmxDZHF4WDl2c25TcDBPaFh2c0lCazVWZTVkblR3NUVhRkFNT1F3V2RrS01pbE0?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3o4VkJxY0Z6cFNqaV9kYm82T0RVcmxldlhFSnVLdUxndmktbGxsb0N0bXFyRFBkLW1UZmpyQi1VYWsybW5NNUVqbndiLXQ2Z3FUZjg1Yl90VXJoQ0pRYUdUQ0tIcGFSQ3JJTC14REk5MUpuVjFNbHgtNXQ4aWpjWlNqR19ueDZVS08xZWxES1R4cGdIbU9iakwtWkdYNVdRbGY3UlVmMC10dmpNRTRV?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd05mMmpBeWpuS212SHJRT0paY21xVGtLT0pNMzhBNFRWdmVQQjAxQzJrdlFlMU0tdktZdVEwbWowUlpGSDV6dGt3dThOc3RUR2JEWGo3UW9NcS04bWhaWFl6cEhibmppbnFhYkItQ0dzQ2ZzT3ZnVjk4WXJETUR5WHM4NEZ6Zw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
