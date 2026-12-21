@@ -221752,5 +221752,239 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/tv/tv-news/2026-disney-channel-nostalgia-year-miley-selena-demi-jonas-brothers-1236771689/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/europe/ukraines-central-bank-makes-oliinyk-first-deputy-governor": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTV1MkNWVXF0aE9xSFhITU5QSVZaU1dYZFN1WGNBdlZhOTdLOUEtSWJMMDRMVWhrVVQ1RVBzVkZRM2tneGlhZThsMWxma3BjNEdnUDlhS2g2blBjSGpKWXdJczFJMXQ3ZUpKb3dTLVBIYXQ0VFBNUWpWMGVwbVFvMFZ5X3czelZBM1VvdnZfUmpJaVl3TVZuRVRyaVk5OWJUSnBaVXBDMHFPVDRNb0E?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQnNqOHJoTjVhX09MM29qcm4xT3l1ODB2NUR5Z0hHM2VZcXI5eTVSbmJWRThROTM1bVpuS1NId0lEQnlSYnp4SHJQOEpqVnJNYnFxRU5RWnRienNnV251LTFWUDFReS0waXZ0Nnh2cS1tc2NaQjlya1FzRkRuN2Fvd19kS1c3bWc1THZoNTZYYlNsZTYzSzZVR1F2SjJPSU9LcHNnQlN4SWJ3WTl1dy1sWWhYb0NhbC1ib055T3NjOHMyNlh0aG03anRqWUt1RlNSY081T1Ztbk8yWms?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVNabzl0RmcwdDNValMyRnlPR1h1Y2Jsc3NLbGt3VnE4SGc0ejRleWJINzBtcndZTC1oTUd0bkVxYUQ4eThselFVMF9tSzRaVGFkQTVDWW1keGE0WXZwc0tGYW9RTHFIMkJ6cHdaUGJGckhSOF9KYXFJMWFWUV9iQ0dScWtyMDV3S0JXeHdYU0Nfa0pON2x4X0NtcC0xZ1UtbWRvVGxvQVlSX3JndEpSSg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rNnBsc2pLRWQxQW54RTgxQWR3NnZEUExpOHlHWWNsd3Vucm9peW11V2pGMnp2eklRT0hNMGJBb2p6a2EtYTJSRFIzcG11SHpRZTRXN0dWQ3hlTWJDNkIwdDEtbWR6NXdLRktOc25Tb1lfWTA2ZlE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-evening": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/culture/best-mnd-culture-2026/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html": {
+        "image": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVdpWFNMRGFSRlZMbGg2LXNFbnljLTRlb2RBNjNZSXp6aE9razc1ZWdvZmJxQjZ2a0lFUHUxSUVIMjVEQTV2aE45LU1WUXI1Q053WkFCaEV6ckRuRXNwTEZWSG9xanRSZHA1MThPNV9oME5lZ2FoMWtJTVd1cFBmblJOUGU4OUk1OVBKNW9jdEt5LURHMHh2TXlnYTJ3NFowVDFsRjM0Q1lGQVBkOE03TDJ4R2U5Ykw2bE92SGxfd3U4anRQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXB2RDdQNngwMUZhVWg2RENnVmQzTS0xdnQwZk11ejFWdTUwY3o2azRPYk1JMlJ1OXN5MkREN3V1TnB2NFg2WDlqdXpEQklsazZWeTdCcTIwQWhMaXJ1Y3FxajBWOUU4RkNiNGtSaDdUdWp5OVRYWjBQUkYxZDltRmEwSUlUNDZkY1g5SzRTSi0yY2hLRkE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/europe/greek-court-sees-evidence-linking-intelligence-agency-to-predator-spyware-since-2019": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZld4UW9qVl94SWNvNFNObkNXalA4UjlDYU9pOGZCdFZSS3huUzZlSEg3NmgydVk2clhxeTVUVFV0ZXBPUzJPTzNiVW9RS2ZiUXkwSWdWbU1uUDVKbWx0a3BCTnpjOHB6eExGcTFwbXZibFdrN2tyLXZxSFVEXzlzZjN2dnhLWUpBY0g2OU9hdVBOcXhuZGNGcGVyZ3VBSGdLbWVlUEhSTzhBUXY3X1lpUGJ3RXhRYW40WGkzTnJzbXdjbjF1SnliWg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzZfV2dTY1FGQlhNU1ItcDA3dFhoTGl3eE56TlR5Mmp0V1FtZEROdzIxZkZ1SGhIY0MtU05COHdOYWk3LTdIaWEzT0J6Z3JJN3M5dXlGbHZnVzFfamk1VmVDS1JQX1RTM3FobS1KUGlGcWZtRE9kakNJUUVsWkI0X0I2ZzZqOFVyQXl4dmpiN1Rmb0NFWDRiNzMtOTA0VWM3RnM0?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/general/3376274/australian-journalist-believes-rights-violated-during-thai-detention": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDRKVlFoZWRUemFiOE1kX0JKbm1oV1FDeDNRaXM2c0phbGxpNEtVd016UkdHNnoyUXZqa3NTekVPT2xlRnJsSWYzMzBnQ3QwNHh4RU5pczdJVW1yeEE0TGE5eHB1UHEwcGFfN1R0ZzFfYko1dkczMFVqRnRjUFFSQkR4R0tQS0JSdkdwSjFscWhDQXRBYk1lWUxWdDVhZDNYSGRTdw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjROcUNIOER3R0dDb2RMVVZrZWM4SUItSVNFVzctTmZ0VU1RYTBkOHdIeWVpME01bXdmVjZGUmwzcGFOSEJ4Vi1VWWdoQVQ5WTdXYlRkbWN1Q3RjaFJHdWxBOWlXTkVkR0stcC11YmdZSFV0SmhxUHVWTEtMMTZzOGRqc251NDZsVEtzTw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenlrczNaWTAySkcxODJJTUVEeWgxaGU4aVFUM0k0N2diVXRvcGhzRlNsTjVEQ2V6ams5ekl3dnRhMjVsbHFBN1A2TGJwbzN4Q3dRQ0puQkN6YTI1ZnFFUDdIUUtkNDh4cWtMZ19hR1Rueld6U29ZLWY2N01Ya3RxcS12X0JlaE9qYUU0UE9vVm9sSklRcmZILVFXaw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW91MTFwSWoweEowNmNOR3lzb21MN1gwR3ZMMlp4WUZZcnlSdWxjNDNnd0JSM1BnTUN3RHRiQzYwVUR5WF9BQm9vS0VtTzlPbkc0QXNvOXQteXlRWldMa25kelFMclI1eml2U2NhaWw0Qks0bkM3UDV3SlFySXhzZ1E3WERHbEM4ZGNwNExjdHJYSE14S3I4QjB1Vlc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/movies/movie-news/titanique-live-capture-film-london-performance-1236781353/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ21fNTdNWEp0bDVjaHlEcTYtQ0NUWW8yYlhHaDBQUUlIX3BBZVVOeVhiUzdwWXFpLVQ2eEFrZUhuRXd3ZlRBZTRZVGRBSW9qZlpKc2RwRWZabVhraGd5X0JvbGxFVHRvYU9nd1QwQ0ltNGtsRXVGREs2SlNzeV9JQWswVmIxTTdYN0V4YURnczJ0REhMZ0l2TW5CaHE4WlhFVXBmaDRJUnhTSjDSAbABQVVfeXFMTy1DRkJKRUJWRWtuNjNJUU1sUlZoaS1HVWl2clJydGptVWtjMFRhRTMyeWw4ejZZVFY5Vkt5Tjh5SEpNZkxEMzhzWmpWclk1TDV0Tngwa1pLMVNmWEprbnpzSF9nSEJqeFVlUmZVOEpxbnNTdlBJQnJ6ZUxNMVl6QjladTdYcWJxRERxSHl0eTJ6emxmTzZ6OGx0ZTNOZEkxbTctUUhxdjhmbFJFWXVhdUc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": {
+        "image": "https://www.google.com/s2/favicons?domain=politico.eu&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR0E3c2RCWm9OMTdHQVcxUzFSQldfaXRoV29LZUVOV0FaYWsxeExCdjZ6aHczUEdRMThaLTB1Nk9zclhfT1htSkY1cXI5Z1UyNmtVbWFTQjlYSjA1MmprX2Z1TFFCTWR6OUJYTElyUXVRX25DaHZtRllmR3RZQk5xOTNMbUZuNjkyTHhFQ0k2NlZIV3BlUlZELW5fUWFWWUljWXlv?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVlrblVJRkhOampUUktwX0p0Ny1Nb2tlU1JLOWx6UzFwanZDa2FzV2hEU29kUGJMS3pIOTJMZzlPM1VVNnk2bDdNWTdReVlNbFV5eUJYRERkT3JsblEtdHRYald6U3hrdnpxZlMxakNCME5fV3BmYVFNR3JvVEJhTmdfeFpCbkZv?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/culture/mi-burrito-sabanero-christmas-mexico/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcG5XVjItczJMdGFqZEJ5NmVSQnV6M0w3SUlJS05YaU5iVVVBcVJFekZ5OVJwX3VERlJLTm5Zc3YwT3ZhTmprbEFMYnpFQThyVHZMMWY3dWVaYXFBRmM5aTNPTm9Pc2h6cmpHTmg1c0h5TnNqSXp1R29IdklPNHRuN1MydmZiRzlaUEg2N0VXRW1oUXJXQmNManB3V2plemZOcFNIVEE3a0RnQQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4ODdONTk2SVFNbUhwV0xMRWxlVWxTWTRlb01tVkpTOVYxWXluX2h6WFNuUnpCRHRfSjA0?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdzk2OGtqbEZMRlVBcFVJN1E2QlJqOTRMX1ItR2IxdFQ0ZnZpbFRpSFgzVks4cDlWR21JVzdVMnFQM1Y5RVpQdDBvX1VudG5VU1pjb3FqdndtSlV5WEMzc3VCSVBJYkJHX2FVdmk4RTN2azFBRDJfc1IxS05UQUMySDloT2pncGJMcmc4R19WOHc0d1FlOHVaT1g5NGNialVhSEJRVExYOWlZd183bWE3b3FHRm9rMFRGX0lMUURtUnJBQkVMM0U2YjV3cGxZY3MyR3M4NEhWNTdUd3lKbVdxVjV0TUxHYTFQRTBMTExPeTliYXp0RWhhR3dtYUpCRDBsM05nbnZlS0psY1ZsY3J3Y2k5MllMZ1B2TU5uQS0yMk1VcjA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW93eFJQMzdYZUVsYzE4aXJBeExMVE13cUd5T0tnQm5NSmxUQXJZMnpfM29pYS1WMklqR0lXN0RLQjd2b0pRTVhHNDlwZ2M5eDN5WjVteVBEclMycWJUOUQ4TkM3VXJUY1VSOVVqZ25QQVJPS1JORkRZaDVuamdLU3BwWHFYQm5fNHZEN2tDTU82bERQbXNPVTJBQllsdmNV?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUlReGdiVnhQU1dHZDJRdTM0SnJmR0Y2QXQwcW1sR1RENDFMRHhsM09YT21CNnVrazU0YXVSUm9sdzJWNUozbXZtS0VBbEZ3ZkR1TFZKeXY0M3ZKQVdTTTFiLWxPTDl5OW5RNEItSTJaWG1zWUxiVFJtMkdKamttdnNGXzc3RmJQYUNURnRuRTkwRGFFLUxscC1YN2I0aWhrZmpYc3ZfR3NMTGtT?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": {
+        "image": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
