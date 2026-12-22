@@ -222682,5 +222682,215 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html": {
+        "image": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1BjZlF1MXZZMVJJQU52YlI3dzBadlUtN3VoazZ5bTcwaEZYaTc1NktST2twd3BJeDg2UGw4Vkh1XzlrQ0oxdU82MUFkeklfRkYybFBNcGR1bGVuajZoWFRBbTdRTC15UGI4c2FGRHJEOTBfZzhJNk5qSGNyTXo0cXlRbGpnWkVzMlFBeXFFbER2cG1lX09mQ0FIWQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/news/writer-detained-vampire-novel-provoked-femicide/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY3BkZGVnM3o0VWVfTUZ5WHI1NGRESFVJM3hvbHc2U3RiZGVUR2FmT3FrUUNMMTFoS1dOV3F6RG9GZk1LejdmUEYtODRaNmlydG8wbEdoTVhuWHZHem9WNkdsZ0l5SkZoa0RmbXJHM2h2eHZkYkkyNklsMHB5bnE3WGJXSTNPb1NzclJxcmJ0UUcxT3A5M195UFlVQzNhTmhVZk9BVnpPVW50S3U0RlV3bzNmelo1dnRpWmJsTXFWONIBxAFBVV95cUxNV1dXbWFOTktSa0FjSmJrVk9Fd3VPbS1qclZOTFEtQzJnVTZoS2UtYkhFeHlHZGREMURMeldQMGRSX1phZjZETzRIdWtXZ2paN00wTEZTLUZIQkhXejZiNTNkZkJ4ZXZfRmczNGh0NVp3Qlp5R21FUTlDcncxZXM0M190bHdkOThEZ0dMcGRBUk9KY1R2b2tCcEp0UHIxRU9NaXE5SmVQTXpxeDdKV0pfVk1WSjZLR2ttTHpsV0hfNGZCV053?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/united-states/major-chip-gear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.thehindu.com/news/international/bolivia-says-miners-trapped-after-deadly-el-nino-floods/article71846852.ece": {
+        "image": "https://www.google.com/s2/favicons?domain=thehindu.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iQ0cxQU4yVGIzSW5IM3V1aXRUbWRheVpMcFRDcUVGNnBHVTByelJVVTVVcDBLQnJBRmZCb0FXZFY0Q3VoNUhLb2piT2xYTzRTYVh1eHlCZXRZeE5sNl8xWk5QT09UZmNjS3ljZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/politics/sheinbaum-us-treatment-mexicans-ice-mananera/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGlMLUVRQUM5VUdNazBNcWw3U2VKYkw5cXpHU3ZueDhLVUcyT2wzNzVDSW9pR0pkWGJIYTdDTThqRmVBRnd2QzY4ZmxNbWc5czVXLVRnQXNnNUNhUWRXNndwY1lfU3dJb0QzaHlJRjJuN01DOXZpRFRiSUd5UmpZZjF5QTVodkFKSGdIUFlyRm1OcFZwU3V5RmkyTF9NZkM3eXVFcA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNVnNkWXltRTkwWUx0cy1aZ3Fua2IwQlU0N2RTbGNSV0dFWHhQX3FtZFNHejVHYjBnS2hKN2hXbU1obDVVN0RZWEtTZDZGS2R4bEFwZ1Z5Q3lEZHhrckNZbTByLUVHVnluYnpaeGFCZmtHdkRZSE5YRnYwM1ExcWp2RFgtcXFHS2ZzbnozbDR5SEl1Tk9zNXVSVFp4UF84Zw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaNXkzM2lvZlRPcWxvM1E2R0RNQy1uWEJwZEZRbDVWUFB4UHRBaDY0QUdrWk1hQmVGRFZ3?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMVJoeFVsalhOb2lOZVloMzd2WkJsMUswYnNrUUE0d1V2VkRsS2Y0eUw0MzZxVnJ1V29ISHFMZFZsLWNicmlMU0xzWnlidEpnOWxVTFlGVXZET3lSeDQxMmZQLVoydDJWekN3YXd1c3l0RnQ0ZVYyM1p2eG5wdXBCWHVvX1NqMEZxSEVTbHE3bmFOOGJoRHdnMDJaVFItUTZHV1ZtTkxfcWFBcVZBRlhIZFVxQmI3VmF2czFoRmV1cEJBYkppeExoY2RFcjlmajluRFJzcnpoalJhNXBXdnpGZ01n?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/business/general/3377458/new-year-tourism-spending-to-hit-b204bn": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE54RnZZSlRPa0VSZDNxQ2xTM3JLd08xTXpjQnVnWFVIMTdCQ0Q2QTcyaTNQazBhUk9wM0pVcEl4RktFR3pJNmFXOFF0QU1VaUtVaVZzTndzUFBmSUtHY1NqZFlLMDY3enNueU5acmxDdVhjclZyNVE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcnVaVGtwc0s2OE85RHZpb1RRZUY3SjN5ODlOUWx1eVZ3X21abUN4U0ZJVld3UGRPRnZ5WlhUbkhhT3lmNGNzbkcxMGR3VEIzMGs1ZnlrRVpDRTllZVBlRDd4SXZfRGZMOVVRdXZzSHM5am1ZMmd2dmZ4dG1qZElNLWo0UGlObHVoRlVFTFl3SU9mVmJXZDg2VHhZQ3RzT0RUNXc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTmhBR1Q3RW0tQjZDeDZlVGVudm5BejRDckVFeDdZOEJjQjMxQklZNmtaX2pWVXVNQWx5OXgwamRqRndIbFNSNjd3bkJFR1RlNGpNX0RkbGV2Z0EwNC1CMkVVWDhUN0hzeGUzMlZqZU9XT0lwVi1GVURYQkRBN05LVnJzVlBvV0E4SnE0WVRjeGQxT3VyQXRBTVozdFhfZkRUZHdhODZNUzFqWmJRSHNSOW5iTm04RGxBZVgwQk5oXzZQUzZab0E?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMTVZbFpjdFJJeEhyWnJqc0tYanVCTnVHd0pYb2NVaGdzWm9zYjd4NmhLN0NPZlVpeEFHVDlTdVdzUkJFenB4UEFHdTFkYzFTcWlwS093NFVqaFJhWE9TNU5iS0lBV0VXZV85NjM5Ung4ZDY1UF9HQmZxTGp0WVEwY01IVmEtSnZsbEpNZjlzck1jOGs5VHZxSmdqVmpCNkJQTzlqNUZ2RGdNc3ZqTWlYbzFNOW8tZGRhZV9wMEdyOE5xTVlIcEplQVRMRkZINzVtR0hEc2FFamZ5MDFmYVp3UFhnUXpuc2pwNUw5cmtMMjFBZ2YwZDB3ZV94Y2VCbjhLVm52Q3JZTFQwN2M3UzJWZHVGWjRYdEU?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMzNZYzdST3JmMTd4M3VyZnJPRUVFLUlEMVlNWThkV0pOTzluempyQl9ERWo5TW9JcnQxanEwc2FhR05wSUZianVQTGhNc0JfYVNQdUJVaG5yWDBHelQ3TVJ1Y3dUMjJ2QVNYYVZSc096azl1cXZiWmlrQ2thUTc4UXdmcDVmT0RpNV9xWUFtaVU5TTFRTlFqSkk4TVZYUlhBaEVjRnl5ekg1OVpfN0VTRGFZVVFkQ21xM2ttcGc0U0Z5UERxc3o0Xw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/business/volaris-viva-merger/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNazk5ZU5LZUpMR294ZDNqMVU1QXRLOXkxNkVlcmQ3ZGRYaG1ncVlHT1h5MW5XVFMwRVVjNWVXaDVGdXRCNzQ2M3N1MXdyZUJKUUpIcnpFZGNJYm44b3MxZmdacTVEbGFKYVYtNTVhczU0WVkzZFBzTW9BODdzZnpKa3F2b0JvNThja056ZF9FMEtDbFRfSlN5RTdQcGRGc0czLWRBZWpHUjZXN0E?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCNjh6Nzc5dzNGaXFScWs3ZlZUNHdvSWp2VTYySEJwLUxZbmtfQ2FpQ1l3NUhiOTRwMDdPSnc3TTA0bnhMYlE2T0VLQjdtQmNvTWYtcHdaV1gzaDVJOUdYQjNtdm5fdzkxM1FZT19tMEg3bnFvd3lpYzV3?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.channelnewsasia.com/sport/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final-6732851": {
+        "image": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZWdubXpCQndueFdYempYNzNqSEZab2x2SEJuMy0xR2FpR1EzMVdHcFpicENUVndoQ1psNW1hTGJhdjFtMXRwb1JRdzN0UkVRY2x2U2FyZlpTU0lBdC1xMll4MXRMVjA4Rmg2NFNuNVZyMzVDMUItV2xEZG5oVHZXTGxLc3VmaGttR0drM1NQMy1qQlJnWlZhSGdhZjl0SDhPdjZQN3NvNnZoZTk4alJpeS1ST1pfWlMycVhSWjZKQTJYQnVqUmJBM2Jmenp6OFU?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUkVWN0FZaVdOUGY1RlM3VVQxMjZRTTIyM1VyRnNaVldzOFZTV3ZMWGFaQkdfSVBTSHNTT1JWMDY2bkJldll5eXdNSXVGODBGVmx0U010enF3UF9BNjJfd1BHWWtJN2llaTFoWmM5ZldQX1g1ZmthV3RMZWgzRlZWM0lkSXlsV3JGb041U3c1VV9xWm9KaEViOXowenZuRGlidG5XeXVBdTNvWW44WHF5RTNzNGl1cENpU0FwcQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZktkZHNGRkl4LW42M09tMFlBUzhneUJlWUVZOUdXVmZfb1ZMLTlZeFNSNVdfYVhtRDc5Y00xRWx5eE5FdmVhUWhBclF5ZVJQeVhvZzRzNnFpc1pCbDhwUlpOUFdwNFJrYWotc2k3YVhaZ2hxTDAyTnYwWmxqbU9TRFNBTzBLTzR5S0YtNmNJODJLTXFqYzFENXFvSThoblBOUXZzNU41dDFRcW1pc1BOedIBtgFBVV95cUxQd2w4U0xVOFo0TWN5OVJSNFYzY0NRNmVmczBIaWhJdmVIdjY4UlEwMUd1VlgtZ1FsY1ozR0FQQWNkUnUteWZJSnVNTGNwUlJHREoxdHVFQUxvNzViVFJnaS1vU1hHUXNZOHk2ejd2eWwtT05uQWtfTzJUYUpzRksxclVNNXotZ05uQVlZVWU4a2M1ckNsVHR1Yk1QaGFwNVE4bkg0UThJTHNkLXN1TGhzY3kwX2Eydw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhULV9YTEtzTXJtRmZsamZyOE54M1Rma0dmSUR3djRyRjJJcnpIU2w5UEduMXBEZjAtQlVfX1Y3cEpTbHNmMUE3b194TU03LUN2eXRxS0NxOWNJb01pSDJZNjc4TEdOcHdoak5uRnRzWFpPd2hrVVE3OEVJOXBaRTFPVDE1Y1Bkdzk1OVc4ZGd6VUtPcDAwVVlFTnZwbm81a0dsRVFhRG4tVkZqZ0ZGd3g0Vi1yOFdoNy1BQS1HcXpZYkRhZVVSSQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
