@@ -224716,5 +224716,113 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/": {
+        "image": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://allafrica.com/stories/202612250285.html": {
+        "image": "https://www.google.com/s2/favicons?domain=allafrica.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFOA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/united-states/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPallLZGdsM1dnVE5wZlZKeEZRcjFfN0cxZzJFSDd6dlRiUVhORVN1WVJlUUhIQlVyN0hMTHB3RkxBeW8xX0hUUkFjcTU4enVCb2liRlNmMFR5NEw0TVJiNkZBTWtwS01zWkwzMzN3Q1BjcEFxZmpLb0U0NkUwZHdFZFFqdkh3dHNtaUF4TU8xLUhiZGtnSHh4VE9hUEZCR2FNbFdrYWVGZm5mVzRTVGVJa2lTWTBjM01uNUl2U3ZFRTBDVVE2eFE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/life/social-and-lifestyle/3378798/fighting-digital-dangers": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGRRUHFaZkQxY3ZqMU9uQXNvYXc0ZkFvdmdKXzY1QVdVN1N3U00xUlpIeUl4UV83dW1qbTRoS0JyaUpsMG1XdVhkT0xwWWU1NHlzZk80MEZyTkxVaG85Ymg0dlRDaGgtUnhlWE4zOVhWZkNJcm1UR25mSmZLZVlxR3h3UDdiNzFkbzBjc3Vkb2FmRzZHZ1QtZnV3?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlBiUXFLMUtseGNaSTdzYWJMc19ZSGctS3h4OUlkS2x1aTFiSk9hXzZyT0U5SE96S1JSMDYyOGlaVWhlYmViUl9VYk4tbmhDcEdUOTB4ZmZ2UmZCZHV2dXFDVDYzUURNazludFRfSERBc19rS05uTGVjZzB5bTRqYVF0Ym52dGctSlZxNWNmckVMallDYmJuLVM2QkNodFN6ZXRCQUVlcFNRbU1jaGFQVWxMRnRoNjBUTFFMZWxn?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UU0RYYldNbGJSc0xWQjRrR3BRODZqdElXQVBRbG01ZVF2b2phV09maWlhQjJYQlJWUVVpN2dpVTNmYjNYZ2xBYXE5cDFZZG15NnN5R21B?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnJ1SmxKVmZBV2d1YnN0RlM5VGRYQS12Mk9jRnZFNUp6WUpNb1hrQ1NxOU0xSURuYmFXVWV0LVozOVdPVnNHZEkwNHVkd01QQ3k3RHVZdHBxc29BaVdqeTRQbm1OR3M0bEVrbjcwcG5JSkdlalZmRXV6aUoteTM0b1h2Rkx1cmN3cHY2c2ItbDk3YXNhYVBuZ0paNUJLSEhaMzR6dNIBqgFBVV95cUxNdUlteGt4dGY1MVhVeHllR3o3VUwtYnhGWmdEdl9Yc0d6QWZKN191MTZMSEU0R3gxNW5SdF84cUlicTU4TnRzV2Y2MEhNcF95MTg2OUNkb1JZcGdSWGhJQWoyTTRFVUFYa3JkeGhEQ3VHeUtQbEJBOWdudHkzV2dYMVZGNV80VmRvQy1McFpaZHVMMGllT3kyYVhFVjNiS1dzT0hGYW9rOW1mZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/iran-designates-australian-navy-as-terrorist-organisation-in-reciprocal-move": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenkxVURyRGJRRjJwODZjY2xxVWFTQjJLNTAxWDhweGZac3cwUURhREdtcGl3X1BKLU93TEpLZ29zbjlQNXRJa0RjczBBWi1wTTBPSHFla0pUaFdSMGJ4XzhSZ3JOYm5jOTJPSWJGQk9MRU9IMm5aU2ZNTXpLdExzTTZvODJiRUd3eEp5V18zdGdwVFRSRk5HalZOREJfekZmbnVNZVdB?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFFyV1V5Z1JwWm56QWc1Y2o1c0dHNl9jVDdEQWsyVjRlLWdWcnpoVWtKX1JnT1VfQ0NlVWh6UEVYb2lkUmlESWlBRHdEcmt6V3paREo5ZG55ZVhkamZMRDJadE53RHZmNTNfa0NmZjRTTlZuUTFRZGMtSWpVZW9jQ0dCUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDBhZmhYOHFmSl80bGJNTVMybXB1T3MzZUFYYldMZllVa21odDcxU3FBWG5mdWtBQzRsUFFMZ3Z0OF82WF96dExjVUl4VEpxaV9LY3JXVFdnUVRrTkhPSjJJblBiQzFjVDFiNTdfZ3JsNEdBblMxMDJuamNWNS00MS1QZnBoR2szbi02bWJTblVFdk5hcnhr?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTJqQnAzZ1FmX0huQXAwVHdna2FONXhfRXVDQ2VjX1FGejREU3BZODF2d2V4OVdrZlVsaXl1ZGl4T3Y5dmZYVE1hZDRBM2RPWVI2QnVqSFFLbzNMLUpTVUpiTzJ2QllCOFRvUzZVVmE2dTFJdm9raVJJTHNOQzFLLXJWQWdzSG56VXdtVmYxVFk1dkcyRGlLUmVjeUdqMWNNT2UwT2JNN2FqUdIBrwFBVV95cUxOYjNXZGljZEttZ2oyeTQwVTZhQVl5ZHFBMTd6ckowUWdsUTlMUlR2YWlxaVlmN1hZSXpjWnJmU19GMXIwb0pmRmpsWkw3X21zbHY3Zk14eXc1S2xQOUh5bHE1OXJsZ1JEWm9iUUE1a25xUzJKMGY1cmg4Z24zUWY5NXVhbVJLbTUzQW83bVkyOWNhYW1iZjBWRjltQmtyQXVibzZ4aHY1d1V2NEZ4R01v?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
