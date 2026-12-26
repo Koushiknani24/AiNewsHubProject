@@ -224932,5 +224932,191 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece": {
+        "image": "https://www.google.com/s2/favicons?domain=thehindu.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/": {
+        "image": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/culture/spirit-of-christmas-mexico/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtaHpQaHRkSUNvT1NVeTlXcGRURDYyN2FzcWhnZnAtZWdZSGVpODhTb0t3TDFMbzJDWnlmRXNINVdIV2NMNFZrTzMwVmF3TmxjVEJNMWVYNUlEeUNkb0pYM3FnYzVTd2lDeDRNSm1HdEJ3emxFeU5tbA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmNvd1h0dWNSd0t5WEc3UXR2MHRBTF9VNDR3UTZlWlFTNjNqRVNCVkY3WGdCNnlmSzJBdWJla3Q2SWc3LWs0SDVpT1VZQUU1dVRvQ3dkb2pyNjJlekJnVjJPMTZhd3FMNWZMS0JIMlp1U3dsYXRQYW5UMWFkd3NTZ1VhTlRRNVBNeDJlTEJqMW9PX0o1anBrUDBpd0V4czRja2Q3cDdMbHBaTE9Oa1F4R3NhYnZVckZkRG1IOHhYOUVXUTNRYzBVemdSZVVsQQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBOOFJJQ05fM2N5c3Z3dFFpbE4ybzV2dFU3ejgwWnJGbXROVzJYRDlaZW1vRlprb2YtOTRWVDRiSFI5bzcwV01NVGItTENrSG93YXZPLWljVG5Uel95N0xIWHJPNUYxX0FoVHRLWDZyS2EzQQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGU0bGQ5eEdsQWlIU201dFJKbVQ4SlZmdnFvN3FuNk5jSWlXUWU5eURZRjF0U3ZSZEhka281WDhpNjZQazVRNVpqa01VdzFoUkQxOWsyV2U2VVJ0ak1ES3kxVEpUODZWUXFSR1lTUzYxQUlvNTZOczhmNGM3MFJnbzRPcG9ISFBERG5vbHdYNUdlWm9QbmNoSzBqeFN3dUdSU1dv0gGoAUFVX3lxTE52TU84cDVFVmthRUtoQzJnSVdrWVU5M2JuR09uLW95ek5uMl9yU3NZdEVONWYxcHMySDdGalhqbWF5ZnVjMGhfSm9QNUtMNDBkLVVfSGR3MTA1YmIzcVlTam9rcm5xaVZQMWFFNDQyNmE1aDJnWGc1Ul84b1d1UWUtQkpRRnJfZEM5Qkl2V3h3TU1pZUtvSG9WQmt1anM3V3lKZEdqZjNKZg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkJRQy1qNnZQUzdfakZGSjhqZ0hIYnNXTUw4di1SWW9UeGJGT1F4aDJHVTBUcllYMDFFZWY3Sks0OTlsYkFDNHpGVG9pekY4djdRdnBESjljN0J4VFJOQWxDaHZQOUJyNHlVMkRjRzZsaVBmX0o0SUlDV3dONlBZbg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmJlX1ZRNkdxNmR4b25YSm1oUms1VFJvaHdUUkdDSHdUSm9CZy1Mb29BOGV4M1JRZUFBSmt4d29kQkF4elhDRjc5Ylg2REZOelgxTEtqWVVWYlU0Rlg3MmxRNmlfVGNLSXowS0U3UnRKeWpNTlAxZjVremVMa3JwOXNIaTlIUWQwcnE3OGwwVzFsLVlpY1RmVmNnMlhvR1NxaUpV?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZldQeElwVHpqaWtkZVNERjdwdjZCLVZyRWRrWmE4dkR6RGFUNldkY0JSQlhBQ1NFelZ2eVZWSzZSRThkcUZoNGNPbXd1SVIyYUZ6VHhwcERJT19DZE9sZXRGSkc3dklmY2tRaFJpeTV4eEpKYnR5V0VfRjhsYU5VWDZqX2s1bWhFQWRlUlZ2TTBrQQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGhNa01QZ0NlTlNtQ3dYU1dVam5UOVlpNm15Y0lLb1UxS19tdlBSSmRMWTVUT1JQRmNBSW5hczFUSnJFZm5jMUNxWldwd0wyU3o0WFMxR080TVdaTWlKcDNOSWR3QUFQbmhUbWJTTGt4LUo0R1JHbFZKQUlNUklNNU1idjJJeWpMZHZGSTNrdlZzeGlhRVJtN2VTbm9ra2txT1Q0TUVKQmQweWs?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkJNSGtQbWxCdmxQUFNMVXJ6anpuSFZ1Vnk3MHFxeGxyOW1PSmdYMWZGZ25CeHNQN3hteVFVRHpuQjkzVjBxZmxwWHZ4U3J0X1d5cm5ub25tdzg4MVI1MGtvTmQ2VXlQTG1Ja2dHVmZCSlZLaUt4NXJMcC1iVVU3dFF0YzV5RnF0MkZRS1NiYUtWQjVyM19KUHJqTXVTd2dfUjBJWnBrbThaZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/general/3378842/new-year-exodus-starts-early": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRmlPSHJJM1IycXVfcWNuVnJUMTU3ZTI0aVFhM2NUaU55U3RyZ3JiU0JvVXFyUnlEVElaMlNJeDVYend0S1lGUUpycU1DXzNmbV81NjJOcW1nSFlhcTR6MnNrX2hDa21pSkxnRm5DRDJCMVlXMnJOT2JXSUlDMndYUkE4OTh1SENvdXc1QXBXVmtobHR4MWFXSVZfY1h2ZGk1bW85QU43WWozLTduSm1Dd2E4UkRMOG45Ylp0YUNTZ1lhdEhpczhsYy1JRGlRM3p50gHWAUFVX3lxTE90ZGZ2amEyOXBxWXFpM0NmbWdSck1HdHlDTGhka1ppMjlRT3c3RjRSak93VW53aHVxYW10S1RoVXNiVGZkdHU4Ul9MdlpBM3pPYUFJRnJZRzNOcU50NEx6cUZzeWRYWkY5WTdnNkpUS0R3VXFLZkhhcDZWTHVyeUctZmZBU21oSXVwMnpIc0JkSFBxc3BRc3J1TE1pNzhrMUg4WjJ3aFh1ZVRHR3lvQjVsM185SHZpQ1Uwd2VaX2FhVDZDb1E4dUhSTnpacVl6SzBSam9HZ3c?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUNCUzlhT2pYQkY4RTZXUmx3b0NhUVpyZXRHZjBQRnZ0TGJBOVdyaUREU0x4V2hpUFBsQUNtcVA2Q0w5SGRLdjd4b3IzMGV0bnlKaXVjNUVqcDJHbXFpc3F1TmFwMVVXdE90eVhZeV9JdzFzSTZ1M2dBV2hrcy1OU244a2FJQzE3Z1FKanppakMzSEdZX1VxMUpfaVlBeTVvUm5sb1Nkel9ya0RqOVAtQ2JQcUhVc2twWHM0MkFJRTVleG8?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXcxbXMxMmRJNW1Sa3V5emRwRDVEejdFS1hvdnhDZFBxZkVrd2FhdlRZQlJHNHhFTXNQd1dJSVk1aDlYMzVRZVBOekhPM2RKbXEwajBjdXU1bVlpU1I1WTNCbXhYM0JycnAybTZvXzRrR1JJd2RzUVhmMXNkaGJ2Qm1KMkw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/news/news-context-ai-ceo-perspective/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZk1DdzNJLUtsQ3ZOdTRQeENrcHNuVmhXRFc3ZFhCZHFabUxpaFRUTmFPTzJNSEtHdHM1R0Q0NkNaUG9pNF91SmI3OHNiWTdzX1FjbzN2SDM1TXlnU3QxdTdKWlBtR3hucmplMDhHX25MYXRtWkxpSHhVQWY3b0dGNXN2MkhYU1FHN1JZaDFQYklfOUU2aG84UnZibWlOWXNxNy1XbkRvdGh5Vmdia1FkZGY0MEZyZkItMzNNUE1DcW9WMWt0OU11NnN2WFB0VVpsbEwwNnlWdw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFJ6QjFaUVhNZlpSNzdBcXZVY1dRNGxhMnBMVHFpckZOTHcxS25wM0xEUjJzdTB0X3dMRXpFeDVDZjk3RnRYTWxadzd6d1FHMnNLaUFjaGFHd0tOZjZvSmZNS0NRcGtLQmMwLW5lLVJlUndJNF9UOTk0cmpseXhsUUFFQW8zRlAtYUZJdFVXbm55cHQ3TThMS2tVQmVRUlk?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQalNjMDdNX2NYTHl1bWdmM1ZqQ1YyNkxkVWNTMGVEa2hNOGVHWm43enR4ZG1ZUjE3eDZrdV9PekliSDF0Z3I1S2hOUmhDaGREWGg5enphY2pZcVZXTjlMcm5FbUVqVXFqVFpjSWIzQjdQYkpDQUJ5bmhyRUI4VXhQcS1qbktfdw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
