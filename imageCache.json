@@ -225406,5 +225406,89 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://economictimes.indiatimes.com/news/international/world-news/israel-protests-thousands-take-to-streets-in-tel-aviv-against-government-pm-eisenkot-warns-of-dangerous-incitement/articleshow/137073632.cms": {
+        "image": "https://www.google.com/s2/favicons?domain=economictimes.indiatimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaHVxcm04MVVIUVgxT3NTNWNIbFk2YzdpWE52Q0dmUGdfMVZ6TGZtMUQzUWdvWFlVT19sT01HNFR2SE12N3FTUjR3R0JjeVllZWdrX2xVYlgzOS1MSk9vOTlTaHhydzhMM2pCYXl6ckliZjc4UlZ5eW9NT0RlNWg0c3A3VzI4OGFrS2dMTzBMZGxqcWplbGl3T2t6b2g2R0R4dGRBb2RuOVpuQ1dsN2pxdFdwbjFNS0pFeHhDLXp5QXViRjd5bEd1b3Nkd28wdHEyNHY1dmk0TzFFa0ti?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOamlCelNaYllMZVVwQk1LMW1Oek5sMlU3QW01SG9zOG01dDZsaGQ2Y1gwcVpVVC1zYnJzLU04TXZLeGp0bEZYbmFZS2tUUkhnTTlidXVzbFJaTkF4UGdPX1RSam95RjhRU0JETmFsVXVWc2JqTUxQSlBYZ0VOekdQUzh1bHg2bE5UQ3FPTVNLSGU2eXVBZk5fUzFTWkhfZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/beirut-airport-suspends-flights-as-hezbollah-supporters-blockade-roads": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc3ZzSm42bnRSVm81Tk4zZnItTXhqd0FkdFdQRDBIYjltbzlSbFZ1X21XVUtaZmhRSVNEdGJCOVltRGVrU0FkZ1RvZWZ1ZHNCTGxHQlZLM2czaXZ1YmRrM0dpWTRrYjhOMFBESkd3QW9vcG9UWHl3V2ZwV0JLVWV2V1VWWHdZanV6cVplYU12NkxMdVEzUmdLZlZMSzNIMXZ3Qkg2T2tPaDJrcHNyRGd5cDRpcndxRk8tOVRhcVhEdTl0eV9YYnFBNUFSTUd5V3Zha0NWTmRldw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkJWQkpXS3pCV2phVW5oWWdPRkJOUXlfelpRaW01ZDFqRU5PTUphRzZqTkNVRTJwTW41bzZJMXNrX1EzRFA3MzNTSnA4Z3pEeWhBU1lEMmktOExDS2hXVUJCY0swTmxLV3k0RlFEVGdjZFNhSm41QmFnbHB6eFdTbldJYlJkVnN1WV9Kei0zc1ljM2dFSU9IRDd3bFBUTHotU0VhLXVvVE8zaDRqcEJ3LTEyVjNNUklXRkJ6blhtLWVVWklxcTZOaElZbEtmZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0RTQUZsQ2RQRkc0YVhVX0ZMNm1iMHU2eFJvd1ljNEZLdGdCU2I5Q1UxZDJISk1Nelc5eFl5d0pHUjdIRmtYZ2ZPT3BsQV9USU9HaXk3NVgzdmdQeExNUTd6SkVHQnc0V0FuajNWelhaYjFpVTRCajFVNmxFN1EzUlZtNXFCU05GUHgzdmYzanZwTzctR3h5Z2I1R1BxUFJPNmwzNTZJRWxtX2t6em1HQVVZdlVjNGtCM3Ew?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/life/social-and-lifestyle/3378999/who-passed-the-taste-test": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2FsQ1FtZ2xWU05JNm5kdnp0VlBhQzhhLVV1VERSdXlndVI0anctY0RETzJVTEtpUUhaUlhvREthQU5SVmNmaTdVNDR4MDhMSkhCWmZ1dnZzZUZ3MmpRa0lOSVM0NWR1VC1waDZkZWJDc2hmVnVkZ2JuSktycmM1UERTeGFiRDdRTlp6SDNpQlFrYzkzUzZ2T0Z2RjliLVNEd3ZQNkxsNzhfdFdYbnlvTEhUYVRoWWfSAbwBQVVfeXFMTlIwZFI4WGJlLXU1LVk3c0NBN0VSNV9IcFJaNnJzdG9jNmVlRWtOUk8yOERidi1jakxGQi1ZTEpoNlQzYW5QcW9oYXBOazlIUDZ5b0xlZmZaM1JiQzJCbXA3NmxfelBnSjBYeVlrSGtWaldmSGxOc1JtZzNHbWNYVnhRQ190cmdtV1ZiaU5OMXN1RzRSb1dyU0tHWFlpTkVQUXpJZjAtajBBLXQxQ1VMdXFMMDJRRjZvX0dUNDY?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMkpTa3Q2TFBJSXdiMVVaYUpLWEVwX3R1dlRYb0NSbVlUbV9pQUlhYlB5bm1ELUM1WndpZnNnd3B1Umx0S2lFcW9BXy11TFdiSlp5VGtjQjVIM1RRVzBqTzZ5cC1YQXFheTQ2OWhHWEM2OG1iX3NUb1RkZmFXcXpIakFIdzdMZndBUVBGSUxodW0wMVpEY25ZWm1aUFBMLWpha2NlaVlCbjVWV1hULWNXSFkydWJUVVF0bkhITVVVaG9MTm03dnRPYTZYUGR0RUZ0R0xTNDJNazhHR05oNlRRX1N3d09IY3EyTXBrQUpFdElYQ01qbUt4TFJmR3Q1SkxlWkxTV2xzVk5naDlMU1JScnZnOTV5OGc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
