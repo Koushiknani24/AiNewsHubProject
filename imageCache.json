@@ -226840,5 +226840,215 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/": {
+        "image": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVl3X1d3Y1JiLTlLSF9haFNXR1RLSGNBMlNuNUhZdE12Ry16VVVzY18yUldTLXdkdHI4RFJSWkpCZ3pWQnV3YldSa0Z1OTlSZ3Eyb24yZHR0UDdINEFGUnJDc1A2UTBfS1BmVm5LenphSlVTcDFoc0poZjVBUGZSaA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEZVWmp0MkFTbF9uU1NhUXp4NVlrMjQzUDdpTW80ajNKd1h5VTBDaWZSM21Xc2xKb2d3aExjUDVLa29xUVNzcW1YcTJ1U1l3Zk0wV0FETlBVSmVzQVpsOW1TWTluTnpOelVuMVBFV2x1TmdDb09XcXVNTDNnXzU1eXJITjh6cmVHTUpxWUp3TkFLVFptMVIwWkRia1J4d1EwVVFzRkZkZGRJdC1HYkZaRmtuOU9QdE1kMi1qZWRtZHlwZFQ0MVFUZEd3cw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.rollingstone.com/music/music-news/slayyyter-crank-breakdown-interview-1235684492/": {
+        "image": "https://www.google.com/s2/favicons?domain=rollingstone.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/": {
+        "image": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/argentina-raises-golden-passport-price-to-500000-adds-residency-rule": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRjB0b3Z5NVE1bTFVV3RCZXdGRGZNMF9KTzkwTkd4cjFvRmJUQ3FhMW1uaXhZdGJwRUNtTDJiN2hFeE91Q3hjdDJSTVluWnNiMGg2Zng0NFhTSzgzbTMyVGgtcFhGMzVwbHVLaHhldDQ1UXFMcjAxR1lXRXVUdGFiMklzcWxqbXNGNU5QRXJPQnNjMms0MV9Qam1ubHJuNUNpZnl1X2cxRDFaVjBCOUFNYi1DQmFjd9IBuwFBVV95cUxNX2t5cWYwekhodURhMzJTNnZ3WllLQXZoNGpMZ29XOVFVS3JwREpKX0NXMUs1RjhUOFNxRnRYemticlpZbTB2MkVveEhoNFB5d3dJNG9TS1ZiQngwNXBtd2hKN1VPQWJodGVJOVRqSklmSkExaWUyaU1hNjR3ZERTTFVkWkV3T1NVNWFfd3ItaHh1U3pIOHVnZzFVb29GRjU1VnVHZUIxU0V4V0lNTzR0LVpfblE0T2xqd3Br?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbjRpMzV0NDJadUZydmJmemh0c1Z3VGJRb2VYakhOVjZvX0NyNmhTS21aby1hRm5taWJncllPc2lSYThuZFlTXzBCOHQzOFU5dm5WTXFSRXNabzJWSUNsZUFBdEhTY3V2UzZQS0tLSWJzUFBSRldaZ0ZFd0JMZlhDNTFGaw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxONTlhTmVaRERsRElfNlVKb3FxZ1drZGNVd2dRSzl2RFFiUTIzOWdKRUdjOWJ4SjdXRVVBa1BNU0lNWno2VnI1V1NONnpZLTlHUHdseGVxOEpHQ1d6N1JaSzhsaFZjTVl1dkVyRXhtR0d3YXhHcWFWZzlMV0xxOFdYMGZEeXRxZFV5V0ZwQ3hHNkhBb3E1aXVr0gGcAUFVX3lxTE9vY0FKSzlueVlRYXF2amV1TC1WVDFpWGIzU0JpUDVkaXdRQWVUcnYwMnowdi1FTUpnQ0I2UENzN0czNFBwanlpMDkxbHo0YnphbFpjWHRFTGxua1lCMjlnd3ZtS0J6RVo4TFl5WnZWeU9JMmdVcXR4YTJFTm1yQ0t1WXpUYURrX21yTVdCaDktY05FeEN5ZFBwbE5Obg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/lifestyle/all-inclusive-workforce-mexico/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UWDZTdk5Rbzk0eG5WU0lFLVZIbjdCMTI2WHI2bUd6ZWdfTC1JM3ZGSnZyYWhhbEREalpn?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2xPdHcwVWQ5SDloWnF4b05Lbi1SeTRjcGFLMzNSdVFHeGtyN2ZyQmZJeUFEVzJLRHNFWmVNazRld29BQmFxM1hpR3VGV3FYaGltXzFBQ3g5MVJMSDlPcDA2SXBNcU5HSzRaMTdWeFhuWnpHWDJUUkZxNzJXblVkNXdMbkVVWUpwdU4yVkEzVzJLYkx2aFJaQzBiSlhydzZQbHc1MkF6c0JwMi0wSE05ZXRoRHVveW9obTZaTmRmTG9CRFl2V0pPT0dEMnRIZlZUSGc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWE9DYnN6SkpCRlptcDNISXVseGJPdUc2VGRYcW1oZXowbTh0YmlGZDBHdG5KVHk4em1QRk1iUTRrR0d0TWk0OVJjS21URmZQZVYtTS0xMzlHcGhlNjdxVm9UVDRPYzY4NEJxWTRQaFNhenV0REstRG0zTVJEenlKX1dlRTNtQ3RIb1NiY2JzeENLZXE4OVcwTw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOczhOZnUyTXhIWU5NOXE4MGN6N0dscjhqTEhWQWo3djdfVG4tbVVuQkFaMGNxZUlpQTR6alRJVmpCS2pxYnhLZy1iY2t5dzZEbWVudlBieU5QMlJlLU5XOUw3NFFmSnA1WkV0b3VfOUZRaUpNRXRiYm1kc0VJdVBtZUhQWWh1REs3OW1YTXEzdzZ4SHpjSHlSOXNDaG5Fckh5QXNsVmFSMGhKNFNybTFZN3BlVzlRbE1qMHZDZXBSSGpjNkU?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHZoRFZuNGdFeXFWd1BmV3hxZTNNRVdaOXFNeUFlZ0ZXZXZLaG8zYUNic1V0NnRvT01LUmJJUUNqOW8xVWdid2FWNWQ2OUltd2tNbHdXUnVGaVdvMzVUMTg4emxTQnplMlJIUkZEMUt0MUtfbmd5VTFoZUUzeE9mbE0zTlBVU3k5NnpBWFZJN05iV0hldWYwaDI4WlV4SmttWG1kbmpSWGhIRTI1bzc3TG0xNl9RTkw1WmJINURnR213MHFJU2c?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX0E1YWdZNzRmZHVaMktBdjB2Vk5KSTdCeG1oX3BBUTFCcFMzR1o3ZUNUaFM3NHI4aVNqc0lWVS1IZVFxVkUyWmtBRW1YSmVlUXVtOHZWWnY5LWdCODR3cDFYZEZOVm5xc0ItTnBQX0t0Tk1hR2xKdTdlNllxVjQ5NU44SmJBb0ZMb19STlZyYXk1d2RaRzNHUUZ3?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tZWxrd0Y5c0R0czBSdjVTelRnV3NQeXA3enBCTDVqbzdBc1ZRRXUyeWhCNWtReDdxVHFxaG1jLWlHSkRnaDZlS1YtWG1yV05EaW44bTR1Wmo4VkthcGFWYWlOMWUtN3dHQjhmZ0xSbnZDb3BYR0E?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSE1KNmJNVVYxUlJkZkVoTlFjeXA4ZXhsSzdSTkE1TXRmeHFYTEJqTUVkYVN4bUY1OHRfU25SYXRHcjJDM2FYU2UwQ2FCM3JZaDl0WEJKcmswZldqQlhPWUZJQmk3eERYUHp5cDZqNA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/business/general/3379656/statebacked-ecommerce-plan-draws-scrutiny": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771": {
+        "image": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGhIQ2JPUGxuc0E4M0RDQmpOUlNwNTVUUEV4bmZrWDlWNXVHR2VjaFBROFA2blpMdXdELUdBMndLYWNmQ0w1NDNta29hbTk5N25JQjNkZDh0MXdGU0lQa3Ywd0diVW9mbi12cWlxbjVSbHdFaEN3a3RzVmVINlQycUNKRUItZGZJYWVWcVlvZEU?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTdpcERDX2hzVFJOVlRVY3BzZlhyLXVkWngtVlI5ZDNTUDcxNHFiYkpzbzlzSTFwSE5UTi1fY3RCWGltdmVQMi1NNk9qdnpCeTRsbWxEbjQ3OHNvTDNYcTA2MjcxZzFJT3hyOW5IREEydjFHX3lMZ2JxSDRlNGJJT3cyS0N6c0pWUWdyNU5ySS1ZZURkZ19wWDl6TWZyVktBSHJIeW9NOHhzSnVsTjFqMy1lNjhTQlozUDRKWGdpS09faktpeVln?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/europe/putin-phones-cuban-president-to-express-solidarity-over-illegal-us-strike": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOFYxbXN1QU1xRGFLbEd4YkFVLTgtbFFvcXF0bUFDczVnZ09PMVBtSnk1T1hBTWY2bU1iRUlPQy1YSGhWNktEWEViUlNYTmlVbFRrQXhLOTRDcE9CVlVXNGhMQUxKZ0xpZ0YzQUxPQ2tTbzlLRWtucXM5VFpZU0p1YzlQWGcwVll1TG11X1dlcnVGbjVmbi1SdklKOGFrWmstOTJvSW9oVW82N2c?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEhsQ2ZLbDQ1QW9BNS12TVVUazFvTUNHOERUeWlkTGtjV0QycTFfWFFFeHgxRjRWQmRhZEFadExNdWlnS1JlUmpuS3pubXRCaF9MT0MxbUxVOUl5a0xVNGstQU92YjVybHJEbzdPY3NSNURVMl93NFlTX05XVHJHdnlUYmtXNTV6eUd4Vnp0NGxlTTNtU1J2V0Fn?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-gallant-pondicherry-falls-short-up-makes-the-last-eight/article71870030.ece": {
+        "image": "https://www.google.com/s2/favicons?domain=thehindu.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDBsUE1FRHNXSmV6dGNvNE4yUUZUWE9oZG41aHpKaExGM0Q1OV8zN2pfYkRCMG4zRVA5blRHQnhOZ0NaS3JfU202c2dlSTA1aUtMTzZBMlA1Y0txcEdSRksyN0hSYjZJTnZSVXpZZXlkbVN4dFBBMVVWUmUtc1hVbW9TQlc3ZlgzWG1OaFhhQmt5NmJRdjF1LVFZb0M?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
