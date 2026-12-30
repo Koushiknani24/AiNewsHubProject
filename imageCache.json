@@ -227686,5 +227686,185 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/": {
+        "image": "https://www.google.com/s2/favicons?domain=rollingstone.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.channelnewsasia.com/sport/rampant-liverpool-roar-back-thrash-10-man-villa-5-2-6743886": {
+        "image": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbUFFeVFzV3M2bTNmRGNjdVhKSk9qeWRhZFg0ZmlvNGc3eGZMUHFFQjZKVy1IcFBONjYyMzlIRUZPRzZ5Y0llUUZNX2NDWDdsQXJXOG1lUkYteE5zanViQ3ZERTJGRGh1cVFqbktsV0JMd210N0lCdTB4MDFjZHJMRXkya3IzZDFpMDdOMFBoVWE0WENxdFZCbGtWYnN4Z240YUdscHJwbnVKVXQ0ZXZ5eUZ1VFZxYXI5OG9GQkppTUEzVmFLcm5KNEUzdmFuazgtT0ppU0hqNTFnNDVBN2ZDNm9ydXllSl9kSXpDN3ZyWFhBaFA0ekU4bDR6UlFSOG81N1R3NUNOZXpPTE9y?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpQnIxaGJZVGtLckwyM2IyTEpJX053RmZXOGZuNnpBMUVoN2JGa29FTzRjY2EzZVpvNl8zQ285NG5ZeFpZZ1BJSmdmaWNqZUpNck92eA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/news/navy-dismantled-67-narcolabs-2026-more-then-150-last-2-years/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxORzMyeW1mRHExQVhHcWg1SklJcVlzNmlnMWMzbWV3anVrX0l1SGpvTkp2cm1ITTR6a3FkbTBYajlTa3UtOExETzNCRVZBVFRtVmIxTkdNR2JiNFg5M2JLUlJXRElBaC1HQkxaenZuX2NXUnAwdUFvczg4THJSQ0R3MWhzYWM4bXRYdHR2eVlqYkdjX2theFZyZGJ0VWdDbWZ5R0RnYkJ3RFJNS2psRmZlRXpVQUE2VThULThndVB2Y0tTWUJiSUE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.npr.org&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-governors-intervention-clears-long-pending-dues-of-corbett-safari-operators/article71873884.ece": {
+        "image": "https://www.google.com/s2/favicons?domain=thehindu.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeDUxZC1CSGF5dU9NanZ3UXNyc0V4aGszT0tIQ216UXpsd0duTi15NC1yQ2JjcEwzWmZpN1cwMXFYWjk0SExwNDRfTkVndEFtZ1V4bjVaVkZWWl96Y2gzVklqVFlma3Y1enI4YW5pRXgycmZVQl9seU5GZlRrQnczX0ZRenNMcVMyR0xRZ1pwalY1M2VqaG05MFVXd25qMEZYbFRZUmx6WEZXWGVaZzRtbHp6MWZSOWVVSXA4cGNRUXZPY0V3bDU5cEFBa2padFpPdkVsRUU2djVaT0lZV0J4bkt3OVRsZkcyaExfejM5UVY1U1VRNHJJUWJVZVNleXVnVmNUQzBxWkc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html": {
+        "image": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/israeli-president-condemns-racism-after-attacks-on-arab-minority": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/politics/3380098/ill-take-that-with-ice": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb20zS19vNXJ3cUF3YkZ3Y0tzR1laVmRjR3M2WjM2MlUtNHo3WUV0ejRxVkFqZGJ2UF9INzBRS19kdVhSelg0N2RvMEo0QUt4akprUnZvZ3lWLTIwbFdaSVFRQ0p6cW5HMXNxQ18yUWdFc0hYd3ZnZEF3cGJzazItc1J6NNIBlwFBVV95cUxNWDJWT01UQUc1emdRQmVJVVhMT2VWZF9GRWRDX3l5R2d5MHRiMVpDY05ZTkhWVGVuTWZ3MDZOa0Y4MmRtYzB2Y1NFTzFEMDM4UXZvaFRoMjZhTnlkMHMxNTZ0MkhUNkFjR2xVVWpDY1A0MUUxMjJUTlNQMHdtVFVXN2F1QnBfekFoeExiX0FNOGxzZm1KN3hz?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVRGWFBTaW4ySWZGVzd0bzNxVktwclp2U0lmT3pBUXJKUkV1NDMwN1dGZGl3ZmNVSGVLazRSYi12WVdIN2hvQmNtc1ctbkNla3U5SzItX0JwSXZCTWd5XzVqZmVYRXNEZUpMMUlMNEFuRU04dVhwMElfY1lrendmLWpPU283dWlqUHZXenA1eWVQN2VKNGNBamU5MXFwZHFDNExLUWUwMmZfZzRIZVpB0gG0AUFVX3lxTE11N0xRMDFiYW9qdHZGVERKenhBcE5IVVNhZUNxNi1FRkRkNjZ1VnVIcmxqZTE1MXZKQy1ybVFlLWxxcFhGTTl5S1pBenBydDBUeUNCQmQzS3EwZ2JjSGNiS2RweTlMM0RTQi1xODhKWWR0dG5nWFcxeE04MFZJYXRKUDRINF8wcjdyOFJ1Rlowa0o4WnVlSFVTbnhUWmZNTk1UeHlYNG9jNUxNSzhmLU42NDZ5dA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFJlNDllNUlaS3A5Nl9KSVVlU0MxQV9MaTB2ZmNfWUJRQVAtZjhVbmFCT2hLNXlHLTRJYmpNVUZaRUliTC13ZU9KblB1T1EwNGxMTHpmV1dEQk5kQmo4cEtPaHhoX2F0UXU0V0hpRlQydGVNd2hLcXlNT29lazRTZksyZG15TjVtM00zOQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxORzJmdHA3Zjg1LTkxWDVvSkdFNHBfSU5TVlJxSlJYT1gtUlNXa1B1aXhPTXo0NktTaThMTjlHaUNKY3J1cVpEaC1CaUlDX1czbGNuTnZOQzdndlJOSTB6cFVUZENQbF96T1RaT2xvSGRrYVE5by0yLU5hczk0VWI2c2ItaTdpNUdUTlhpRm0yQW84V2hO?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPampLZi05bGRlbkU1bmVkVDN4SGF5NVpndHZyejhFOXJ2NG9BZTRZR2k4dFlPR1g0aUhRbWxOUDllZGRxcHBKTmlITUt4WDZhTG5xalRmRDRkSkxaR0xTb2doaXF0MzEyYU9tNUFfekxZLW1EeXhRU0haZzFxaE1lbjF2N0hHclVCY1pUREJydmFOU2RPQndTVE9oV21qS05ZSTZ2QlpRWkZVUkZyd0E?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/opinion/2026-predictions-for-mexico-ceo-perspective-2/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGNrQTdtb0d6Q2JKVHVKMlpvZXQ2bEtDUE5TUzBOeXM1c2pnelNrQlB6TUI0OHl6dGNzclprZVBqUlNRQTBsY3pVeGVhTWl4aWd4N0M0NnZqRnhqM1UtNWhCUTdPXzUwOVE3a2lSS1FfTGJCZDFOVmViM0wtSC0zQTRzS21hVnZwMURzWXJvSkhPaGd2Y3VZRlhKT0NLLWUzeC1FMjhYUVp5ajNueEHSAbMBQVVfeXFMUE5vNVJPSUx0OFpOVmFNU0ZMdzlxOUwxSEFoWlpaS2lrcUdfZzdTRzJWdGZRUzdTMzFEQU9kX3VrRnBiX05ibkJPTzR3bTBMUXJPVmRVVEF1T2lPYmhPaTB3OUFTQmJxM0xFRmZ1OTZFcmp6ZGEwQnNJSk03cEVPYTRYZFhWRkctaU1zY0pxVlBaeGN0NHJWMk9ZcW1GTWEzcHc0Snpya0c5MFVjRERKOWNHblE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/europe/new-year-ceasefire-between-russia-and-ukraine-begins-after-deadly-strikes": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHVFMkZlMFEtb2Zod3AwamdBUms0THZUM0h4MHBtUWdJcEpzdXY1VnZmNUJpa2NMMldmYUQ3X1BUM2o1TEp3aUlaWXBlaGFXY2oyOTAyWnl2Q05kdVJEZGxoYWh0THFFdHJsNmpBNVZaYjQxdThCcnlUQlFRZkxNYVg1QVJRN3ROS0EwUTdLODU4V0lvQVdxMThhRWs5MFloNHlCS05jNFpmNm03cVd0emhhaG8wUVM3TE54ZUhR?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0VRdWljR2lYZExQNmNaRVJJWUpSTV9mbzNtVHpiZFM3c29nd3dfYjhLeWUyck5VQ25Fc1lsX0E5bE5ZT0w1VENOTkY1YWMtY185dmkwcU1NS3oxR0F1SEJIc2ZqNkJ6ekJ2QlZET3RySVhCN3ZwWHJ0NDA0bGJodlB5bExMZjhWWFJlbXYzOEh0NjBocHBqTk9uTEFTazM3RWYtQTVmalZNZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZzlHTzlFTUhNZHhVVGJEQkxHTUE0LVh0LXJuaU53VC11dXJWX0h3dnhxV3lkZ3FCMFROZVJFTlJYOUJpa2o4UTROZ1pWZjYtXzFSbkRxOF9yb3JidVRjNG14Qmp6VWNSOW5DUlRUQm12cS0xdVBDMFptODBsbmxHdTBxak16dmh4NlYyX3M1VFhEcG41VjNNM3BIeWNUYXoyOGZEMFV3ZFhmd25EeW9QdDdQRmVRQjNrMzNJd3MtS2oxd25NRXc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
