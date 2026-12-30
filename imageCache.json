@@ -227344,5 +227344,167 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html": {
+        "image": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQTdkNW5BdW9lczJjYkhzRnBTVWNvVlViRWNuQmxiYjBrd1A1dnUzVWFNVEtJNDhVTnptYkR3WDlfcFRiQTNwbW16V01xQnVrcGhSUDNHLTdhTW9IUGpjTGJwZUkyTjBmaTAxcVhod3dCUlFIWWVuQnNvSlA4OW9zWGoyTjd1NXlLcjkzYXJmUkJlSVE2d2c?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNcnhSN241NFNPM25LdVp1d0ZBazFNQjZDNGJtLXlpSWM0VllLN3A2MnQ4OGxuYVgyRy1SaVREWlZkcjRZMHpyYml4cGpkSGphRmxad1YwaFNWLWE0VzExT3NtTkc2QlZ5RkZBaEtDeDVUdm5waFNJS0drR3ZmenpaWmYyMzB4dGNiNE5rd1dMZTZMMnoxdlpjUXJIQUxEZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/30/im-proud-of-you-boxing-champion-usyk-sends-message-to-ukrainian-troops-from-world-sports-s": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoT1BVZExvaE1mdWk2LWRQdHI0QUxoMVlWNGRFM2VyZGFxeHN5VEQtSUd0WFBiYXdqeDVFcmxrNkhjcTN0aWJJV2gya0FtUDByeUE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.hollywoodreporter.com/movies/movie-news/france-box-office-hits-post-pandemic-high-film-movies-2026-1236787304/": {
+        "image": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUlRZcnJYM2UtVXoxazNZcERadFdxNnptQXduOUs1a0s4ZGdWT2xQRnRCWWtseXdPSlRNbXFmUmVnaU85ZGFucXFGVkJMNkNTVk1fSTFmOElCT1BKWHdUZ2ROYS02Z3hZNThzU2hKU3lqTTE2QWUyMFNxWjd0NUdyZW90M1RHemh0SnBNVWxfbVFxclgtUER5cmZyLVpnRmdncFpjSWlkY29lYjlnT2xyRWYwdFdVbEliOEZMR3FUT2ZEcFpWblVnTTRPMC1nUDJNX2wzSEhhNU5uSEJKRzM4QkJCLW9QS0Q3ckJteVBZY0hCRllmSmVzeHZkTmgtcHEtVF91YWdQY2tlaHRQdFNnLXNSSEZoek5UR0cwYU90Yw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tRjcxWG9LWVRJQVIyYnNOOE1zV3hnMW1BNGJyS2RkbGJnWXlXUlVQRS1RM2xaUDhMZnc1VEdDQUZMTm1NXzJiSC1YTXRfWDgwWmxveGdJaEFIbUpXZGM5TzRZYUZoLUVEaHNOSU5lajFnLTJUMWNNVEFzUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE14ekd6Si1qOXlhVUdsbmxmTy1ZTk9tYzlKM1hid0lIcHoxbzZhSWZNaHBDb2hhcFdjcVRUTUlrNmxDV3BrV0poTzZrSDhhdlJxck15LVUtX09raklhTGF5bkt6SDNyZWo5X2FlTmJlb0EwengtUVZYWXc4ajA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQSW9JMkhRSnBfM0VkU29pOEhWVXdXdkEwSmlIUHNHOHVTbnVmalB1aWJhbEFUV0w0RHRkODhpVlZ2WElkcmZtdzJfRk04MnJZTG1qcXdGcEI3WkVUREluLWpzSnQ0Y2hoMmZSaHNqYlRTeFZRSTJfUWtpQnFhUjN1OHp1c2o1TXdKamhRd1RiemtYeWs4dk5meFFFQUI1Zw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYk85ZWtnQ3BEZG1CT2VkQVhjVXlHZHlVaWRKdDVXaGs2bU1nOUwtNVhPeTZ4ZTF1LVVrb3ZYZjZhNlMyQmRxNkpWVFVodDJzWjVoQ2VySlU3azRUc0xuYW96WjdPdXpPLUNtRHhtc1hBRzdkSk9HZTU0dEZkM2tBX2NVQW9hekM0TlVKNV9HT0VkUE9Dei11OFlYTjBBOVJ4S193TDVyS09UVXF1R0l0dGh2UEFGMGh3OUdxUWFRZ3B6bzNDcGN6bDBXR0VNd20ybjdmSEVJempzbEdsV2g2UVZnblRxRnBLZnJDd0xHaw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFFBZ1VxczZrdEdnZ3pjUXdrZXpWWkNRTjEzbzNrLXJRUXdHeEFSS0xHbHRPSVNOZkhKVHRuVHF1STdscm9sS2lYRWNRV3JUQVRuYW0yM3o5V0kwdzNab0Q1REZ4WWhXT2h0MW1EakdTZy1OSlZRNjQtLW9seS01UkZ3ZTZyYndqYU1RVXhwWW9oRWFmOFZaNHprdE9JSmVuQmdrTmhvY3pmRjNC?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/general/3379965/senate-speaker-drawn-into-telecom-regulator-drama": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUcxd3NVYkdDaXZkeWxMczFHVXBtSXVwb1pjQllZQURhY2stNXdzanJQTlRKa0l6UEIwMzlzbnl5YzFYM0MzX1p5OXVjR0N0ajZzZVFkMENxUUJxZ000OS1sZTc1YXpEa0I2WkRtR25KaUxYbkxLUEVyN2V1b3ZzRWcyNVdzcGc2MmptaVVvTHRmbDF4MFVRUGRCVG5Hd1pOUE9PTDF1UE9JSFI4dThRUUVkczFLV1hFa0o3ZGNicW9uWHV1Q0VoN2R4Rks3QQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxONFZESmpDWTF0NmZFMndVODBZUEtIbnlJdXkteHJVWnJRSUZvT1NkdGxXd09sLTZJNUp0QXltQVhQa0JZZjB3TmFuUWctRkg0YzF1LUNmUFZ0TWJwdmR6M3ozZ1BPakhaUVc5YUdKZDZmel9wU3ljM3RsNkRUVWF2cnVnbUM0UUNMTW1jUEZ1ZHV5bTRUVThSWl9Ic2lzYXExdlAwTWpnQmNqa3JpcUlieGZfNVlaaXBTN0l0QzZFRThSUVlzVkdEOW9Uc0JnZw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGRlc3JHekUwdV9FdUtzWVZpaGJiM1R0ZnhhYlVhTGk1SEZ4dk8yNVJRSnc1emVRVnI1ZTM1QkZBaFJBZ0tjNlZiOFg2QUdNcWE3bGZrQlo5UzBIbnZ3cml4NTB6bXd6eWpjSEdmMGI1Zll2QkwtaVd0VWVrb1MwNkpvN3BER2tPNWtoWTExYTZhWmVrYVJYZTYzQ09qN1UxV29Rel9sVDFQdzBzX1Z0MGhHVllFdmFjU29PWDYxQnQ5Z3d5Wi1SNFRaQVZwMEpBaDJ6c0VqeXlwWlVBWG5LV0RWc2xkcURWNjhj?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVk12X1dmTUdrdmZGbjZDRUdJeDNQT2lCVjA4R3ZKdzdpZkxfSkNuQTNOSXVVbEZrTlVWMFhrWUlBLWFIaGtFUlphVi1rQ184MDRrZzNQYU9BQnZ2c0dQRjBoZDN0dFE5aUdMYkdNbTItSWQ4SGZkX09RS1NnTURoODN6UktuelVDZFlvSzQtM3pBeWRrSk5UdktxZHpqMGxodFdxQjlXYkwxOVd1cHpV0gG0AUFVX3lxTE1Nd3Q3TlBWRlBsUFc5YlQ1OS1Rc29BQkhhbHJ5TnBtMjk5NG9XVVdBRkoxdzJ2bnV5a2NZOGgydmloZkZrdTlzOXZlLW1BQ0wwNi02a1AzUHhRRXRVRlp5TWJPUUNxZjVQMVZSaTZVN05pVTFPcWdzbl84SkVUNXRZLUdSNWJmRU5qczRDOElLMkp3OFAzZm01aHBLbFpzTDhBNDBhMlEteVExQm90NmN3UmRIeQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWtQem9iblJwbWxVZC1LS0pKeDVoWHFtYVBrZnVWN0VQeVBQQ2l2S2hJaUJDS3hranNMUFVkSlpvU243OTdBYXFoR2JHN2E5WDl5clAtaERNN2VBeVllSl90R0JnSUszd2hScWhmQkd5T19DVVhGdUlXbm9kUUVaYk8wY2RJZU80eWdpVlJoWTg2UGQ3cUZLSDJIMDAzUUNCVUYzNW9LTDRIS0JPZjJKMnNRRWRQSDB6SC1xanVqXzJzbUpaOWJEcEVFc3JfUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPclZHVEZveDY3REowM0FHbzB2S2ZHTUZxbjB6bWdvSUE1U2JrTFpOZU9OWVY2eVZUQTJseUlzeERLTlU3SkZZYUE4STNFM2hVVUM3WHBZazNkOURrMGVVSURWV0NXd2llVTZRM0dWZlFBNUM2Q0JaM095bFpZUHhPLUU0U3U1a09S?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjNZZzlfVmc0c2lWZnZkYU82SUNKQ3hVQWJwNm5NamV3NmZ1UDFfYnVIeW85NThfdzRGVG85S1M1UDAxX0hZd3I3S1JVZkhScERiVGxIbUpJYVJFaW44ZC1hRHd3NnQwcGVBcHN1UE1zNGRPRGhVNzVlaWk4Y1lyNnVvYlk2aERIN2EzUXRkck1SRVNJQllHWjVn?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbk16Tk55aDM5eHoxN1ZYWnhGaUFnQWFSdjJhRHNybmo0ZlMzZ0ExX0xEbmsxdzJ2TDBINm5nMm1xWlhoV25yd2RoUmtkQm4tbVpzQ284a3d6YWU0MjhSbEJiaHhsTEhFVHBxeG1LZjN3TGNxWm5KdXJDUXRnTW54UlowLVh1R0hRMWhKbEFPMXl1dw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkZSQU5iT293UlFWT0hNbXRWMkxCQUhabGlDZHpFd1BjMkJvMTVYU29FVVV2ZmZKTnZnbWlUeDIzdjQwejFpZk0yUmRWNnVLYU9kTmEwdDJvNk9xUTZZQmczVjNWTXpWT3JINFlTbGZENHRFLWZwN2Z1cmFYUldSY0IxVWJEQVdtdDYxRzlTSWc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
