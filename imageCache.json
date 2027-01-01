@@ -228538,5 +228538,185 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lVmFzNW1UNHRSLWU1RmtadllPTHZIWEVPM09sVEJkRWJTZkY5V0NuRXhsbzAzdHZpd1NV?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://allafrica.com/stories/202701010026.html": {
+        "image": "https://www.google.com/s2/favicons?domain=allafrica.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RYWp1MHQxX0p4S2Q3N3RPTGVJSVA4VjcwYXR0Mmt3akdrVi1LNHk1U3dpU2d3Sk9ncmJaV3lYRFBRZ09fZ2dQemo3VjY?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeXgwQU5MdTFLRW9NT1M0MDd6QS0tTEFqTmpXTVFiU1FVc08yUjdNRU1WS1hfNWZyZG1rMkJPcXhvd2lrUkxQajBnMkh6cTR0QUZVMVJuY1podHBub05LekZEQ0M5VHlQYTVpZW9vWlktS3dSVERrZno2WW85eVZSdnBQSUs3QzdGVW5vekctdklqNVdPT213SnN2cFd1V0w3alhpOHBlNmw3T2MtYjMwVUo2dVV3NXFMSU45YkpDQm1TdmM5a0Vv0gHMAUFVX3lxTE9FUWtTVERrUFNnSTFqUkdmUjR5QXJoci1wSFNjT3ByYjJaZVNhUmF6UjVOQzgyaEpHbFZOX0M3NTltV2VyWFdwZlVhcVduNWUxeXpZbERoWE5OQ085aEFETGd5VURESXc2X0dDR0FidDFidnhwbnRJU05JYWVDbWxqd0YwdkcyS2dlTUJZWFlMR19wcFFIRHVnend3SXdITXJwTS0wV3R4RU5DRGcySTFReDhURkx1UzVxekR4MGR2WmVxSFY2R0tHa2tvTg?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTVKWDYyWV9IMlpaYTRMNThUeHYtc2hBSDFYOWlEZGdTZDZUZW53Q2FfQlZKUFFEM09VU0E5d2xwVUFfbXdfeFMydEZMQjBEM0dRcTlncjU5cGVHRWtxdmxxMUpxMWstdnRFajNyNjAxakwyMDRfX3U0LVB6dC1Dd2o3MGJ4QWlXMThrVFJWdXJRZFBxZ2FFa1g5ZWFrbUxVMUEzM2djQVJPTE54ODVhMHVoMU9EdHpJVVdQUmtuV3lVdkU5?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFlHQ2xQS0Rsd0dqRjNvU2FVS29LSjVKc3hySGhyRzFlTTJaSHdvdUc1LW5FYXk2a1BzOFdpeFdUUWNJUDRlbmh3dFRZaFNYb1VYeUFsSUE3SHpPNVJzakJDbC1BdEtybDRaQVc1NElIZm41MFJpNlM3UnIwbHlIeXdqd19vSkNacFdLUU5USWhDR3dl?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBNTdWZnJPejYyNi02TEtUV2h6LWR2TFdsN3g1VS1TaE9mRGhIUVdVZXdBNnFSWC1sVjcxRlpJeF9KejdwSkR4RUNUNUUxMDZaTDRyLTF6a2VLQ2s?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWpZb1VUR0t6WDhSbDRjMFFwQW5IeDVxSDBfNkVCVjI0clV4MGN1VHVTa2h1dnZ1ZWV6TlRocmV4NFA0TkhkQ0dXc3F6WjdEQmlnSDlFQWpOVWsxSnc5SkVadlc0WDlheEVpNmstQ09wek9wcm1WV0dUQmxMSGhibWlTRTRnZEtfYU5Mc24wVmpMbnFlbkl0Mlo3anAwRVU?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/general/3380384/anutins-2027-agenda-pledges-stability-and-growth": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZfc3lJNjRFTnF0amxEbnZvUzkxVXdZbjd0b0JmbTFHYzhPdE54N205dHRwVzhfaHd5Q3dZQWxoQmZoZ2J4WXlTWDdkYUpIT2RGZ1JFMnRVV1I2UnRsX1Jmd1RoMzdVdDZ6Q3I2czl3M2JUZXlRRENPa0VTSENkYklMSUJVanU3alU5RlZZR1lQbUF5NzVCeGM5M1VIUlFuUTNMWVZUUTJMMTlsekJkNGoyeVpxV05GTVVIM1J3?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQzc0anFPdnozdUp1cmdqeHdCTHVQT3RIV3pHcDgtNUVnRWdFVGRQUHZpT1QyT3d1cHV4Y0FKQnpQZEZIYl9faW9kTF8xWFROcm5XaEdlN0VNNEtzd0duS3ZkT1V2WHhwcVZjbVBnN1hnSzFlTDBmVXVSVmdiVm1zek5mU2o1VTVBRnRCVkY5MEcxMVE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaGRKSUdHbzNuQ01zSlhFMU1tQnJ3d3o4UGFCY1FkMmRLcHlLY2pDU2UzOXQxa1FHb2dyM0cyYmlxSDF0eGxVNUFMQUxkVUpWTVo4V3RLbFZLdkZaU2EwVjcyXzNzemN4c0tHdU01dl9VTlIzNDNrSUlBcjY4RW15eENLa0NxdFhwNWlTZnlCcmdIcjN5c2dlVGZmZ2ZCbkt6UUdoZEpzSFhCbFNkSG9YalNTM080bDJMcWNzaHZ3NkZzd9IBxwFBVV95cUxOVkdFeFlRWnl6blVBR0JBV3Yta2ZhT1NZSDVIeFpDX3RyUUxnZ0pQOWtmdFZwa1plbUVlTWs5Q1RnbUhQS1lfTVRBQjNMTTI0UlY5SERTN1ZIbmNDTW5mTFJGRmJDTEU2MG1WM09qQ3ZSajJyUVkzRmdqX2h1RW1uMWdOek40WDV3eklMOXUzYzF6RHI2TTlISUtQVE1jMm9QeXJiVTE0YjBOMldYamJVNU5FRVVZU0RocnBEQmFKelJnb2ZkcDFR?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2027/01/01/spend-less-eat-healthier-declutter-simple-new-years-resolutions-that-are-also-kind-to-the-": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTjJpak5SR0NzeHc0X25idk03NlZSNXJrX3dnZk1zeFBMV1lBMUxYSlIwOUlhbmt4TkFuV0NtWlkzSlpwWjVjZWdBSDlDMFYtd3BzTDdlS0R6ZVNubXlBeFhvMDdKekJSMUFTWGtFZmxtcXl0aGY1X3oxS25LYTdSbGs3aC0xTXgxSGYzTnR3?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa3JvYnM4RmZndi1oSWdfbDFKZS1NNGpHRnBCd01sOHhLZ0M4OTAyTlpVamQyXzFGMmxQdXI0SGptMHRuYnNqQTRtM3p5X2k2SS1ueHFEbjRBalMyaDVSNG55TWJGUEpiWGRMOHFmVmV3elpyN1pTZ3pWY0oxZ3cwZWVLcTdBV1R2VWxzWm9CSVg2RUZib2hZc3hMNWZvYUpVMUw5QXhLTkwwMlNRLU9pWnphc9IBuAFBVV95cUxPVFdlVlJFZ2ViUEJ2N29BVGg1WU1sbkloWFhFQjZZLXVCa05tZTVjaVNrVnhyemdPZ3NPTmVzeGdjY1MwRnU0bmhHNkZhVEtBMnAwNHZmUkNzcGhEc2x2YmhGeGtMZXBaaU50RmlnOFpscFJCTk9nczFLWFVjbkhCMUR2R1c4aTJ5TDMxbzYyR29IUS1naXRHSzJBNkpseGltcTF0OXp2aEk2eThrdVJ5aUluUmhDNG1w?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/thailand/general/3380379/seriously-harmful-levels-of-smog-blanket-bangkok-19-provinces": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVVWRHlCN2tzVU9UY2FPZHNxRXNneURZckx4dHJMN2c0QmZyc0o0WGhtNGhnSlBhUFlyTGU4dlVqMFZRU0pFRlEyNzNGZlFlNjc3SnV6cEMwM0tGTFdRMXR4SUEtTUJPZEttaTQyN19DcEt2RjRlR3Z5cHBtdndab0ViTGNkTWJXYUpKdXQtQnFxMFhIX0VXWDBFZmk3aHpmX0szRFUyNlBOUVk1dnJhTENiNXFtZWdN?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUNudFROZk1fWldQNDFDa2Q0QlYzU2toQmc5Y1A0V0lWbWUzMTV1cUN6ZVJQdjgtSjJreThvTHFydDBlaUNFcmpQNGx6Y0Y1LWtsVlBmQkR6WW1lUjNBZzZXcC1qX1N4eUVqMWM4b1pkMlBTaWJUdVl5bFI5S2VHTS1GM1ZaaHlnS2x4NzUyeEpadw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFUxczhwdElfV0Q4aEFsQVUyWktPcmE1ckFKZkNRZ1oxTlY3ZUlnVExGZE12TnBHYi1PSDFGblA3LW9SUTBUNGRHV1k2bWVxMGlXTG1PQUtIMEpLMlNqLWlSSTRfSXVEWEFEVUkwZlBRbVN4M1NyRk4wbWo2ZWFkak02VDJJVnUwZUNYTzNFaEtVZE9FVkFYNlpGbHQyOXVTME03cHNxWk9IbTBQbjctbGRNZElWcVNxTkJ2U2Q3M0VtS0U4bVE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://allafrica.com/stories/202701010009.html": {
+        "image": "https://www.google.com/s2/favicons?domain=allafrica.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUk9USTROWnZ0aktnX3pwQkNRcEsyM2RWVk1UM0xDZFI1eFV5TE1hUXhoY2FTOVpTQ0M3WDExWjdqRjFjcXlWOUtIX3J1VzZTaWkzMG1RZ2dnSk9NR3NqZGZjeDhjdXdubWdhNUdPTVBMMHAtcHhMNWZMWnpBYXQwNzZpOFZhZ0Q3R2V1TFpTSHJxdlBhSHpvSG16SEc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
