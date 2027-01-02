@@ -229108,5 +229108,155 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/": {
+        "image": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece": {
+        "image": "https://www.google.com/s2/favicons?domain=thehindu.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/st-live-us-israel-launch-new-joint-strikes-against-iran": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/israel-says-iran-assault-will-take-time": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0ZkTUpBdjcyVG51STR3S0ZuMFI1eXFPendxeGtBQ2pCeXB6MGFabDZRY05ZcjNVYm1JdVJ0Z0JUSWxROFMxRHU1SFg4WXNtRzZkX0UzNUFVTnV1aUNCNUxhWUYzNGZOUFRrS3VQQ040d3RpTjVERU1KRFRIZm9JeWx1MEhUdHJ3dFpXT3lR?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4weTcyTEdUVDU5NmVXTXQ1ZlNjZERWQVRnNnZoMGtmUjduSTN3cFRhRXVFeDUxendfcmFHRVNvUHRVeXdIYmt3TG9vZHViZTZaSGc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.straitstimes.com/world/middle-east/at-least-five-killed-in-strikes-on-iraqs-popular-mobilisation-forces": {
+        "image": "https://www.google.com/s2/favicons?domain=straitstimes.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZjlGT2FHajg4S2cxN0R6RG40UWIwUUtseC1jaFJGMFdwOWhQNXJNNHFsS3p6VDl4M282NC1Jam82NjJrc2stYlNfQ2RpSFdTZzJIZWhkdF9FR0RYQW5BZW5vT25EZG80NnNJRWpBel9UcENINUZXOWRPSjlzWXRIYlZUc3lmT2hzTFh0aHZkdVVYNS1UVExPbGc4WlB1NG1yVm9HbEg2SllKWXZTU1FyWHBZRlNDX1k1VnNfQkY5Zw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDZQTG1mVDI2QkllY2JTNG4wakVuMl9XM04tZjU3dGtZNDNjNElydkdQNE5PNU9UMGZTUUpUVlhPaXZMUm1saXVBb28wVFBDYkpmWk5YdHFoRkNRVmo4QXJ3TGN1NkZCTjZManp4TFVLcEt6aEl5a0ZXNnNLUFZGQ0MtYm1tYWtIeFZnQW05T0JMeEY4Tjh0M3BwZER5Y18weUJwcmR3QjZrck9sc1NRRHNR?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEhNanRSeTZmXzhEN1YtdXgwY2E5emVwbVA2N0ZabkRYaXJmWDQ0SzVLOUQ1YXNaZXdLMWwtUzB5TEZHREdqNk9tQmxRYnJFV0lDTkNRb3RvaWtzSUtWSUhPV2k3YjdlVjBTckp2R0E3d0xUSTY5MnpTVTNqVFZOU0MzVlQxTVUxTVoteFJHRGVEQmk1TnBTWUVZb0hURnV2WnpxempJamVkQndQbkVuQVVfQk9NUQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWNDOXpSVmlCbkVyQzNKbEEyMXFyc0hkbm8tQ1U3V3NONGh5WV9uZnR1WU1lc0FtZEtldHotaDBwLUdJRE82a05GNUtOT25jbHBmSDVxNkVRbW5yalFVM0toSjczVW5LNXpULTlHY1hkVlRGTUdQR284RWtfX2ltSHFINGM?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUU4ZkVoQzJxZXdlMEIwUkplSHE4VXFMTGxQS3NiNWZMRUpiV084RzFjaVVNdTctTU9kMDJ4Zlh5Q0pqdU5scXI3SXpXVjVqc0JaZUtBektjbjItS3ZmN1h1N2ppZEltcENNemdIS0JqOG4waTFnbzBMMk9QdTFoVXp0T3lkejJ0MmQwY1IzRG1PYllXdjdZ0gGcAUFVX3lxTE1RVmNtMmxrd21PMjU0TlM4bTd0YnVuc2g2VjBhNVFyMDhPRW1tbG0xTWxQNFZlc19sZGtET3dfQl9zTlN6UFRxU3J6YkZGUXBDZnVpZHJBLWRXUGRyZUg5d1h4SEJ0TGRxSVpEd0FqUXZ1WU9lX1luNUxOSlZpdGVfa0VmQ0xWUGoxTklpNW11Sm1KQ1RGN0s5ZWpzQQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW5OdnI0OWk4aXhrX08wM0JhZTJTZExhS2p2TGVHT1FHcmtJM2llUlcxQVVRT3A4RFpxRThhaGt3Yl94akdsb1NpanBWSy01dktWM2RkWlhBVDdCY1VaRHdSNDFUMTAtUWRfbWV4YUtoNnlYSDdyMnFLb0RmQ1dxN1hiT09WTGw5QjZhaVdGZ2Y5ZWZCUTZUOUVkQndrOTZkNGpYbXZXRXJqZl96eE5OQlE4YnY?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/business/general/3380579/the-rise-of-the-machines-in-2027": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeUp6bU9BVS00bkFTanBBWHRTY1hyYXI0aG1rb0sxN25VWVNGLXlHdGpjWFIyOVM2b3g3a3JndExGc3M5aDJiODdSV3dMeFBQY3BhQVBmLUJZVkxjVlJQZm8tcUh6YmFjY2d4UjVxS0RJTm55ak5pOUFwQ0tnazRFZnNfb2pqWkllOVh3TE02SUY0MUVQS0hsT1B1Q0VEdzg2ZXE0U3huU0taR0FQYmQ2Yzh2RjBqRWwzR250STlIWQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaVRmSTI5UExWTnNZQ05wcHpzc3E2aldnRUVYTzhKeWowXzZDcnZTYnZMdS04UGVhVW9OZHBDbnduYjFQU2FGb1Ztb0lERWxYTmZ4VG13Si1YLXA4NDd4eEY3YmZhTk1tOGkzY3FrVXdBSm1EZ0RLUGFrRFpqRzFRX096d2Zab3I5Tkw1YmhoSjVyanRrZGVPMzM5UEtLUkhCbHRwN3g3X2twVUltZTVpZnl3bW9XTjltTmN0QXJhejZuYU1fdk9aYUxCbw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTRnVkNnRlR2dkxFUE9oS2lQU3RQLVNxY1RpY2I0UjU5TnVtWnpXZWl1dlJycTUtemdqRDZKNk83UkJTWkRLZ1VISWhCTTRnSmNYdk0zbm9uUFhPUDdMeXJMYy1HSUZqYzFGYXZvamN0UU5sTUhWV0psbUx4b0d3VzFVc3dEZW5aRDgydVVmRW9JdVZmMkQyc3dkdC1pMTd4akRSZ01TWFZsSGhOZy05OHlmN09HSHhkckgxd3p4UGhpUVBYSy1TenJiX2MxTVU3NlVJc1BIbFlBX3pyVXc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGg5TU1qbHNkcnZYQlpKYlVvY3BIQmNSbjJ6Y20tSlNJZUZweGEtWk1DTkROSlc5Q0JpLV84WVNxQzhzRWVFUDhqTzhRQzlfMUw1QURKdVF1bUEzNDVYVUNNaW9nSjlMa0NmdGktZG5wVkJLOUFxTDZPNEE5YmlkQ05jX1VSd0h3emh5b3BZVDRpb09FMnppNHhsVjZibHhkcS1VdzFVTjJlRWsyWmt3YnRLbnN1MnBNRmI3MkhISmNmRFhYQ0Y2ak5pcko?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
