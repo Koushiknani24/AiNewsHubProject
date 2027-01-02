@@ -229396,5 +229396,221 @@
         "video": null,
         "source": "source_logo",
         "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2027/01/02/footage-appears-to-show-moment-drone-hits-us-embassy-in-baghdad": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html": {
+        "image": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEplenFzVzc3NXZQSTd2d0ZGRk1CV0ZLMzFpQWlKdWRSQXgwejd3T1hQTUtqcF8ySmRMbmt6S0NVb0M1bDdlSWh6akpOZDJ1dENTcUxLYWphMEQ3azdFUUR2NWdRMFg1Ml90MkR0WFVjNGNMYUZnTGpZSEItRTRSSE1xaWs?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://mexiconewsdaily.com/lifestyle/food/michelin-guide-merida-chefs-predictions/": {
+        "image": "https://www.google.com/s2/favicons?domain=mexiconewsdaily.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTEzYUwzQnlLNTdCMkxPSmhLYmVBTVI2NDFackpvbENHWnNQTVhsTkxNZ0locVNQVHFpMGs3Y3ExXy1SbUVLMVZKSzVZS0lGTkFTYjZCNFJ4LTdfemJkQWk4SU5KWXFmUGI3bzQzMUVtS3JYdURYUk82SlV1b0xwZ1laNUJaVEJwOTBIWmtWRzBXZmo1VWpaTktVdWVwOFNOYWRuMUluSG4yZ19XYk41Zm9LTWzSAbQBQVVfeXFMT3g2OUtjWWVNX3laSXowZHRrV0JRWkE4ZjV6Q0t3cUU0bC1JYUpMTkc1QjJWcmRLVkRxcnFZNEx3SXN2UFZoa3g4WEMyWGpteF92TjRvVjNNbkR1QlJJczN4SUJYQzhxQTFWT3ZFRVpiM2RucS1mU1JVTzFfVTZFMDV5eUpRUUtqNm9hODh5emZRVGk0cXdCaGR5UWRiY3QzMndOMXNPMHdYRVQ1WnlKb3FVM1FI?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSDZrWEpGOWIzdTlZbGtKbzlLRktOZWg3ZGpJUXBYTkUxTUtNV1A1dnU2QzRqclBKbmtZam9GQ3UxMEZ3WXVmcG04Zk1NQzlnc3VzYjB4bW11RmRoOUhCamkySUNTV2tFdTdmQjE4bUo1eW1YUDA5Tm1FTVBFbUpOcXNBcndXY0hPYzYwTXkybmtNYlNTSTdHVktsX29haTZlWDZneDNsTklNUkVVX0s1RFpNbzJabnU5NlUzaGFVcHFqWGxoS09xN1NVY2NFSWhFQk54dDREZHlzaEhQZVpaUw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oTWNiV3lRdmxzSEx6VnV6MUtLRFBIZWE4OGR5RDEyYlRNN0x4SFd1UUVVb21nR0p6NXA0?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wMVdjTTVKVFBmbV9YYXlUZG4tQmRNTnZXeWQ1QnBVS1E5UEZVdEZEcFZwZXNWM201VFVTZFZza0VMREppNWl2NGdrVl9YeFE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2027/01/02/trump-says-us-will-fight-iran-until-total-victory-despite-democratic-opposition": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0dlcWlXY0ZnaUlGZjFNUkVlRy0ySnNSRkViVDBBbnNIUTJBMElkVWVrc21qdUpfYzZQNWFPcWNPVmlYZEJHMndEWDhoaHgza0JLeUdtOUd5RkR2eWZocU1uR1ZmZFVyek1ucU1nUTZnY1c1cmZTWEVCaFctVVpKRmJQUVAwUHBSS0YtNzU0eDg5SlJDY3dWUTRTNnE5dnd2RzI4aQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHh1ZnF2M0VpSjNWZm9OLWxvT3RwbUxuQXdRUzVVRWdrczNJTE1FUnRqRzdfMU13ZW5NMGRySWJSS09VMFpvcURlWldYX1AyLUFHWFRpaUcwcDVvbnl6bU4teUlCVHBlMFE4NVFaT2FtYjJReF9memtGZjV6NmJlbk1DTDVCSWZ6YVItR0x0Y1o0UWtVNUhKek9RbEZnOWNTZkxj?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxORncxa0drTHR1S19oemV0bjZ1YmhsTDRsUUVHVmpjNmR4cGxvZFBzVzRwd0syQlEyajlyRU9pWmh2MG1IcjJRQmRFaHpGU2syRWJ5dlZ6YnRxTkJSSnlPOVFwUUtfUklLeWNZUWpFekQ5cjc2TjZMSjA1bFlIRTF2X29QRlJ3NlpkNmZfN004cGYtZWl0Y2JPNA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/venezuela-s-oil-industry-one-year-after-nicolas-maduro-s-capture/a-80306867?maca=en-rss-en-bus-2091-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://allafrica.com/stories/202701020082.html": {
+        "image": "https://www.google.com/s2/favicons?domain=allafrica.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bangkokpost.com/world/3380644/us-unleashes-10tonne-mother-of-all-bombs": {
+        "image": "https://www.google.com/s2/favicons?domain=bangkokpost.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNazNkQlRaR3J4eDJuXy1lZENwVVJZU1p3QWpnYldVZkxQQTA2aW8zbVRWRE50U3dWdjBHSXVLbVk2YzdzbENteVlscG5zZWdIekdGMUlUQ0JZYVU2NVJVU3RYeFNfZTdNMkRfaFZBaW5pUmo0R1ZNdkxlS2JtdXhsXzlnR1p0VWxoeE1MNkJsYWpvN2FrdmZyVi1BUG9ldVFuR1R6Q0NQS1V3S0NyVVpz?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVRtV0haVWF1ZkxMTTBqVEN6TWhLUnpzZER4eEl4R1JfeEFDTEVQQzlrOXJldlVKYVBDVVhLczZLUjRaWll1cUg1NnBabzNXa1ExSHh5NUwwbUpXcjA2TDNUWW1HSHdRODlSb1RkWkx0Q29zMmpzYmZPS05Femhqd2lCQ095WUdMMXJBQnU5RjNMbXRMblNXc2hudF9NdUxFS1oyS0JaSUJSbGFXNVpGVktiRGNoM1dCNUlESkJ4NHVjT3JJRHVN?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWS1mbUdiT2xVNzdjNkVaWkFPOUpLQlNQZXNKZFB6bF9FdHpDb3V2UmEzMUNiSmpVWkQ0RW5EcXQ1dWZlU0lha2I3MGdFVzlodkpiMnJLTUVHSjZ4Ykh6VXlWYURWNWdDUHYyd1J0VGhYLUdUZkhnLUxxUjJfQW81WG9DYw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZkFiMDB4cjlWblp1WmhvX3RuM3dGTXQzRlJGemVXS0FBXzE1MkVQSnNpdmRuSmNDXzVEWng4ZDlkSGItVVdFLUVvenVEX09xbVpZWWE5dHpfZXdlbVBRc2NET0U3YkNwZ3k2SkgwY2o0NkhMRTltMmVsaGZoTVUyV1RhZEVHWmhLWU0xd3NaZzZjWlBHekU4N1lQcThrakpnbk9tcWtwWndWYnR0RlpzVUdRRGZ2MFBFMmZwUW94aVNjR3JOa0Zydk1wdVlJdw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdFpfVEMtckpsb1ZiT2VlSVQ3YW14U1I1aGFpUXc4SHpFTlR6ZU1uamZ5YTVaYm9oakE3YzBEV2FaUklOWGROd2pjME0wb19vQ3EyamhGUmwxXzBqZ1ZBQ2J6bDZCZ1ZzcGgzZHpxY1ZTZDEwR1lmY3ltLXQwYjYwOWpLeXk5QlFTODI1QTUwT044dUIxR2FScDJxRQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf": {
+        "image": "https://www.google.com/s2/favicons?domain=rss.dw.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.channelnewsasia.com/sport/lazio-suffer-new-year-nightmare-fiorentina-hit-five-end-unbeaten-run-6746971": {
+        "image": "https://www.google.com/s2/favicons?domain=channelnewsasia.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://allafrica.com/stories/202701020081.html": {
+        "image": "https://www.google.com/s2/favicons?domain=allafrica.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.bloomberg.com/news/articles/2027-01-02/here-s-a-list-of-energy-disruptions-as-iran-responds-to-attacks": {
+        "image": "https://www.google.com/s2/favicons?domain=feeds.bloomberg.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa2QyUGZjcHFkRXlHU0hZd3pVUTdGQXV6Z1ktOFJLR1FlbHRpRWVlbHdGcEE5TlZVekVvblF5WFVmM2RJRzQxU1dUNU0yTDJBcVdDRnVYWFN1X2NXc25tQmR4aGFzdWZvWVBRSzB0WVpDSl9nYXlZOGJ0NHc5a24zcl96QlZTdGtYYzFvQVdMSEdfN1lwY1FKam9VaDdmdWtL?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3p2SXZOZTJscnpidElUZ1BfN1NMVE9ERTFvY3VPanpzd0RjTERqRHJIVzlNZTF2bGpzV2g3c3lBazY4MzBVLUhrNHBISVl3SDJ3TkNSNE1qM2tZaDlNeWFYczRfUkFNOS1rNnRZWnZ6R2hBdFJod0ZFUmVWLW1BTUNpWnBsYW5hWDh4RFVHX3p3ODlyYksxdUotMm96QUs2QVNabXdsemF0VmRvd2VJdFl5WG5LMGt0WVRvRmJhOWFsMjhxM3J4Uw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSXVlTlc2T0tjQzR2cDJpVGdxSkNfMHQwX183N0xvT05Xa2ZkZHZVMlY4SUFBeGl3dEdtTTVLTnRlZXZCUUNrSlkxZDhaMEt2WWJDcnNNQXVaSUhXM2YzMk05cnFVVUliU1cxREYzTjF3a1dTR3dZVWtaVExjVUdSWU9YSVZ2WXZ5eVRoTExENGVYT19XZlJkbmE2WEZ6eWxuWmdGSHZ2eGN1eUh6Yzd6b1hwdVNLdC1aeXZYNTR0SW1tX0NpRTlHY0xVU0NPVGlCSTQxaQ?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLWJ6akxrRGNVWUhaSHZBaUZuQ3lsWlZ0VWtJNElMSW1PMDBrcjVIMnJKX19FWVpSQ2dzTktFOEoya2hkWTk5OG9MQVNlVlVnQTlVeEZYVS1WUlZQMzZYTXp1T0pjY0dBZldBWlVPTWVJaVNtenF2NzRwTUV6OHp6X3gxSkhYaDB1N1lvSjZicGNoNk9RY1NralVaVzJfUUJBZmVLSFhid1kyZDF3YXotNkRHOXBQVDZEdmc?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha": {
+        "image": "https://www.google.com/s2/favicons?domain=euronews.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss": {
+        "image": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcU5WOGVKOV9udkFCUlAyZF92VDM4WHNHMlhNVThYMENHWk52WGJDYXNIUVZNR3M1Ym82VmdWM08xV01OY3N0d0h3c3lxd3RfaG9IeDBuUWVFWllUZ24xTFBtbG9rRVNyeWdPQUZRVXUxUVdWZldIWW1EV1NlSWIyTzNraGU5S1duR3ZqaC03emI1enBnbjc1STRkMGdZY2xYakV5Nl9YNlpodm9zSDFFbkVvTTN4OVRB?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGRVa1FKNGhLNlJRcVQwblRudU5oNEhmWjBReGN0NkZSR0ZfMklDT0xHeE95WTY2SmlLcGI0TGppN19yc083T09vcEt3ZkNLZF9YYTF1U0wzdDA1NUU5cGtYcUlwUlFUZFFnMGM5bmxUNEZjSEFnRkVhZ3BLOEpVcURhMGpfWDZVNVpxMGVEeFIxc2VuSmY3YVB3N3pLMXlLZ2tVT9IBqgFBVV95cUxPeDlrMlJTLXQ1TEtBYXkxeGRKR1ZUT1VFQS1qRjZ3TTdZdmZ5ME9WT2lQcHpPQ3kzNTBpVDQzaHFkX0NaUVBENE5mT0QxYTBHV0lPNzhfVFM1eWNMSFlhRkVobTQ5Um80T3ItVElNWXhiUXhISVdrUjdETVJ3YnNvanhwYjlJb3RKNUo5d21XN1liSDNvbVBHZjJhdk8yLXFMR0tUWWlfYjg0Zw?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWXBDcmtMVl9GYlh6VDJDd2NodXhteE90Tk9rakRYMDBDNFltblpZUXlfOXhBMVNMRjJIWjRHYW92VEdMVGtvNnVNVTRzVllHcktCampKN0VlUnBwbV9ubFl4SXp3b2JvMkJhb2NfM0ZmalZJS1NyWmotUkpIQk5tRDM3UkRRZGowQmhaaXdIVllXbDh1aEZfRVhUZ1ZmdmJhaUFXci1yTld1QmtuTEY4eHRDRVBEOVNPSXBjcktuSXZFQ3lKd2RKd1BRV1BkLU5PakJ2b2I2bi0?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdElnT291aWhDTW9xRHdmc0VSRG1vaHctcUk2QWhMOGRXUzJNc1BHTDZTbUFaOVlGUkEwMFJ3OE9MX1kyc0JwN3VDRFpJeElLeTltdnpyRkg1dUNqTGpJQkwtYkM4a3FrTXRLa2M5aUJjWUNxWGFmcVNJNWlHb1dBTXdNMWZqMko2bkE?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX19aUEM2bC1RcjQ1eFdPUDN5NDVJNE5GeU9MRWkwUTcycVZDZ3FYXzdxTm5TZzJtNHZka2Z5VmFPLXRmYTUxMTZFVC1LMC1nM2NYbUQwNW1EWEZ4TWEyT1JzNGY0eURmeEI1OUNEdUNpTVZKcUN6ekttWlpZU2Ryb0lCa0NOajJlWjFCZGhWMHhSb180YlQ1UA?oc=5": {
+        "image": "https://www.google.com/s2/favicons?domain=news.google.com&sz=256",
+        "video": null,
+        "source": "source_logo",
+        "is_logo_fallback": true
     }
 }
